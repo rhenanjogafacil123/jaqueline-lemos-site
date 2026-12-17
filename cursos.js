@@ -210,7 +210,7 @@ window.cardPessoa = function (p, i) {
 window.GALERIA_TIPOS = { passeios: "Passeios", cursos: "Cursos", palestras: "Palestras" };
 window.GALERIA = [
   { foto: "", tipo: "cursos", legenda: "Turma em sala de aula" },
-  { foto: "", tipo: "passeios", legenda: "Passeio com as participantes" },
+  { foto: "galeria/passeio-em-grupo.jpg", tipo: "passeios", legenda: "Passeio em grupo" },
   { foto: "", tipo: "palestras", legenda: "Palestra sobre saúde emocional" },
   { foto: "", tipo: "cursos", legenda: "Encerramento da turma" },
   { foto: "", tipo: "passeios", legenda: "Dia de convivência" },

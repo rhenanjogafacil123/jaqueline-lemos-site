@@ -320,7 +320,7 @@
   var fotos = GALERIA.filter(function(g){ return g.foto; });
   mosaico.innerHTML = fotos.map(function(g, i){
     var nome = GALERIA_TIPOS[g.tipo];
-    var forma = formas[i % formas.length];
+    var forma = fotos.length < 3 ? "" : formas[i % formas.length];
     return '<button class="foto-item surge ' + forma + '" data-tipo="' + g.tipo + '" data-i="' + i + '" aria-label="Ampliar: ' + g.legenda + '">' +
       '<img src="' + g.foto + '" alt="' + g.legenda + '" loading="lazy"><span class="leg"><small>' + nome + '</small>' + g.legenda + '</span></button>';
   }).join("");
@@ -338,6 +338,8 @@
     fg.replaceWith(instagram);
     document.querySelector("#momentos .lead").textContent = "Acompanhe os encontros, as palestras e as ações do projeto no Instagram.";
   }
+  if (fotos.length && fotos.length < 3) mosaico.classList.add("poucas");
+  if (tiposG.length < 3) fg.style.display = "none";
   fg.innerHTML = tiposG.map(function(t, i){
     return '<button class="filtro' + (i === 0 ? ' ativo' : '') + '" data-g="' + t + '" role="tab" aria-selected="' + (i === 0) + '">' + (t === "todos" ? "Todas" : GALERIA_TIPOS[t]) + '</button>';
   }).join("");
