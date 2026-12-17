@@ -54,7 +54,7 @@
             <h2>Quem conduz</h2>
             <div class="quem-conduz">
               <div class="foto"><img src="jaqueline-blazer.jpg" alt="Jaqueline Lemos"></div>
-              <div><b>Jaqueline Lemos</b><p>Psicanalista e uma das vozes à frente do Mulheres em Ação. Ensina com linguagem simples e muita escuta.</p></div>
+              <div><b>Jaqueline Lemos</b><p>Psicanalista, à frente do Mulheres em Ação.</p></div>
             </div>
           </div>
         </div>
@@ -107,10 +107,10 @@
     (c.breve ? '<span class="badge breve" style="position:static">Em breve</span>' : '');
   document.getElementById("titulo").textContent = c.titulo;
   document.getElementById("resumo").textContent = c.resumo;
-  document.getElementById("para-quem").innerHTML = c.paraQuem.map(function(t){ return "<li>" + t + "</li>"; }).join("");
+  document.getElementById("para-quem").innerHTML = c.paraQuem.slice(0, 3).map(function(t){ return "<li>" + t + "</li>"; }).join("");
   document.getElementById("titulo-temas").textContent = online ? "O que você vai estudar" : "Como são os encontros";
   document.getElementById("temas").innerHTML = c.temas.map(function(t, i){
-    return '<div class="modulo"><span class="n">' + String(i + 1).padStart(2, "0") + '</span><div><h3>' + t[0] + '</h3><p>' + t[1] + '</p></div></div>';
+    return '<div class="modulo"><span class="n">' + String(i + 1).padStart(2, "0") + '</span><div><h3>' + t[0] + '</h3></div></div>';
   }).join("");
   document.getElementById("nota-temas").textContent = online
     ? "O programa completo é enviado pelo WhatsApp."
@@ -120,7 +120,7 @@
   document.getElementById("ficha").innerHTML = capa(c) +
     '<div class="dentro"><dl>' + c.ficha.map(function(f){ return "<div><dt>" + f[0] + "</dt><dd>" + f[1] + "</dd></div>"; }).join("") + '</dl>' +
     '<a class="btn btn-cheio" href="' + link + '" target="_blank" rel="noopener">' + I.zap + cta + '</a>' +
-    '<p class="nota">Abre o WhatsApp com o nome do curso.</p></div>';
+    '</div>';
 
   ["zap-topo", "zap-final", "zap-barra", "zap-flutua"].forEach(function(k){
     var a = document.getElementById(k); a.href = link; a.target = "_blank"; a.rel = "noopener";

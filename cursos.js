@@ -19,7 +19,7 @@ window.CURSOS = [
     tema: "t-vinho",
     desenho: "circulos",
     chave: "PSI",
-    resumo: "Estude o inconsciente, a escuta clínica e o pensamento analítico, com a Jaqueline e no seu ritmo.",
+    resumo: "Estude o inconsciente e a escuta clínica, no seu ritmo.",
     meta: ["Aulas online", "No seu ritmo"],
     preco: "Consulte condições",
     paraQuem: [
@@ -46,7 +46,7 @@ window.CURSOS = [
     tema: "t-ameixa",
     desenho: "ondas",
     chave: "NEURO",
-    resumo: "Entenda como o cérebro funciona e o que isso muda no jeito de aprender, sentir e se relacionar.",
+    resumo: "Entenda como o cérebro funciona e como isso muda o seu dia a dia.",
     meta: ["Aulas online", "No seu ritmo"],
     preco: "Consulte condições",
     paraQuem: [
@@ -73,7 +73,7 @@ window.CURSOS = [
     tema: "t-dourado",
     desenho: "arcos",
     chave: "MAES",
-    resumo: "Quatro encontros para trocar experiências, ser ouvida e cuidar de quem cuida.",
+    resumo: "Quatro encontros para ser ouvida e cuidar de quem cuida.",
     meta: ["4 encontros", "Em grupo"],
     preco: "Consulte valores",
     paraQuem: [
@@ -99,7 +99,7 @@ window.CURSOS = [
     tema: "t-rosa",
     desenho: "roda",
     chave: "RODA",
-    resumo: "Um círculo seguro para contar sua história e ouvir a de outras mulheres.",
+    resumo: "Um círculo seguro para falar e ouvir outras mulheres.",
     meta: ["Em grupo", "Datas no WhatsApp"],
     preco: "Consulte",
     paraQuem: [
@@ -124,7 +124,7 @@ window.CURSOS = [
     tema: "t-creme",
     desenho: "porta",
     chave: "ATENDIMENTO",
-    resumo: "Sessões de psicanálise clínica com a Jaqueline, para quem quer se entender melhor.",
+    resumo: "Sessões de psicanálise com a Jaqueline, só para você.",
     meta: ["Individual", "Com hora marcada"],
     preco: "Consulte valores",
     paraQuem: [
@@ -149,7 +149,7 @@ window.CURSOS = [
     tema: "t-vinho",
     desenho: "estrela",
     chave: "PALESTRA",
-    resumo: "Leve uma conversa sobre saúde emocional e vida de mulher para o seu grupo ou instituição.",
+    resumo: "Leve uma conversa sobre saúde emocional ao seu grupo.",
     meta: ["Para grupos", "Sob convite"],
     preco: "Consulte",
     paraQuem: [
