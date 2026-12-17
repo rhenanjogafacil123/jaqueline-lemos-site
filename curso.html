@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curso · Mulheres em Ação</title>
+<meta name="theme-color" content="#fff7f8">
+<link rel="icon" href="simbolo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<script src="cursos.js"></script>
+</head>
+<body class="pagina-curso">
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="index.html"><img src="simbolo.jpg" alt=""><span><b>Mulheres em Ação</b><small>com Jaqueline Lemos</small></span></a>
+    <nav class="menu" aria-label="Menu principal">
+      <a href="index.html#cursos">Cursos</a>
+      <a href="index.html#presencial">Presencial</a>
+      <a href="index.html#jaqueline">Jaqueline</a>
+      <a href="index.html#equipe">Equipe</a>
+      <a href="index.html#projeto">O projeto</a>
+      <a href="index.html#momentos">Momentos</a>
+    </nav>
+    <div class="topo-acoes">
+      <a class="btn btn-cheio btn-pequeno btn-zap-topo" id="zap-topo" href="#">Quero saber mais</a>
+      <button class="abre-menu" aria-label="Abrir menu" aria-expanded="false"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="curso-topo">
+    <div class="wrap">
+      <div>
+        <a class="voltar" href="index.html#cursos"></a>
+        <div class="etiquetas" id="etiquetas"></div>
+        <h1 id="titulo"></h1>
+        <p class="lead" id="resumo"></p>
+        <div class="blocos-dentro">
+          <div class="bloco" style="margin-top:40px">
+            <h2>Para quem é</h2>
+            <ul class="checks" id="para-quem"></ul>
+          </div>
+          <div class="bloco">
+            <h2 id="titulo-temas">O que você vai ver</h2>
+            <div class="modulos" id="temas"></div>
+            <p style="color:var(--suave);font-size:.9rem;margin-top:16px" id="nota-temas"></p>
+          </div>
+          <div class="bloco">
+            <h2>Quem conduz</h2>
+            <div class="quem-conduz">
+              <div class="foto"><img src="jaqueline-blazer.jpg" alt="Jaqueline Lemos"></div>
+              <div><b>Jaqueline Lemos</b><p>Psicanalista e uma das vozes à frente do Mulheres em Ação. Ensina com linguagem simples e muita escuta.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <aside class="ficha" id="ficha"></aside>
+    </div>
+  </section>
+
+  <section class="outros">
+    <div class="wrap">
+      <div class="cabeca"><div><span class="sobretitulo">Veja também</span><h2>Outros <em>caminhos.</em></h2></div>
+        <a class="seta" href="index.html#cursos">Ver todos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      <div class="cards" id="outros"></div>
+    </div>
+  </section>
+
+  <section class="chamada" style="padding-top:110px">
+    <div class="wrap">
+      <div class="caixa">
+        <h2>Ficou alguma <em>dúvida?</em></h2>
+        <p>Chame no WhatsApp. A conversa já abre com o nome deste curso.</p>
+        <div class="acoes"><a class="btn btn-claro" id="zap-final" href="#">Falar no WhatsApp</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape-site">
+  <div class="wrap">
+    <div class="fim" style="padding-top:0"><span>© Mulheres em Ação · Organização sem fins lucrativos</span><a href="index.html">Voltar ao início</a></div>
+  </div>
+</footer>
+
+<div class="barra-curso"><div><b id="barra-titulo"></b><span id="barra-mod"></span></div><a class="btn btn-cheio btn-pequeno" id="zap-barra" href="#">Quero saber mais</a></div>
+<a class="zap-flutua" id="zap-flutua" href="#" aria-label="Conversar no WhatsApp"></a>
+
+<script>
+(function(){
+  var id = new URLSearchParams(location.search).get("c");
+  var c = CURSOS.filter(function(x){ return x.id === id; })[0] || CURSOS[0];
+  var I = ICONES, online = c.modalidade === "online";
+  var mod = online ? "Online" : "Presencial";
+  var cta = c.breve ? "Entrar na lista" : "Quero saber mais";
+
+  document.title = c.titulo + " · Mulheres em Ação";
+  document.querySelector(".voltar").innerHTML = I.volta + "Todos os cursos e encontros";
+  document.getElementById("etiquetas").innerHTML =
+    '<span class="badge ' + c.modalidade + '"><i></i>' + mod + '</span>' +
+    '<span class="badge" style="color:var(--dourado)">' + c.area + ' · ' + c.tipo + '</span>' +
+    (c.breve ? '<span class="badge breve" style="position:static">Em breve</span>' : '');
+  document.getElementById("titulo").textContent = c.titulo;
+  document.getElementById("resumo").textContent = c.resumo;
+  document.getElementById("para-quem").innerHTML = c.paraQuem.map(function(t){ return "<li>" + t + "</li>"; }).join("");
+  document.getElementById("titulo-temas").textContent = online ? "O que você vai estudar" : "Como são os encontros";
+  document.getElementById("temas").innerHTML = c.temas.map(function(t, i){
+    return '<div class="modulo"><span class="n">' + String(i + 1).padStart(2, "0") + '</span><div><h3>' + t[0] + '</h3><p>' + t[1] + '</p></div></div>';
+  }).join("");
+  document.getElementById("nota-temas").textContent = online
+    ? "O programa completo é enviado pelo WhatsApp."
+    : "Datas, local e detalhes são enviados pelo WhatsApp.";
+
+  var link = zapCurso(c);
+  document.getElementById("ficha").innerHTML = capa(c) +
+    '<div class="dentro"><dl>' + c.ficha.map(function(f){ return "<div><dt>" + f[0] + "</dt><dd>" + f[1] + "</dd></div>"; }).join("") + '</dl>' +
+    '<a class="btn btn-cheio" href="' + link + '" target="_blank" rel="noopener">' + I.zap + cta + '</a>' +
+    '<p class="nota">Abre o WhatsApp com o nome do curso.</p></div>';
+
+  ["zap-topo", "zap-final", "zap-barra", "zap-flutua"].forEach(function(k){
+    var a = document.getElementById(k); a.href = link; a.target = "_blank"; a.rel = "noopener";
+  });
+  document.getElementById("zap-topo").textContent = cta;
+  document.getElementById("zap-barra").textContent = cta;
+  document.getElementById("zap-flutua").innerHTML = I.zap;
+  document.getElementById("barra-titulo").textContent = c.titulo;
+  document.getElementById("barra-mod").textContent = mod + " · " + c.preco;
+
+  var outros = CURSOS.filter(function(x){ return x.id !== c.id; })
+    .sort(function(a, b){ return (b.modalidade === c.modalidade) - (a.modalidade === c.modalidade); })
+    .slice(0, 3);
+  document.getElementById("outros").innerHTML = outros.map(cardCurso).join("");
+  observarSurgir();
+})();
+</script>
+</body>
+</html>

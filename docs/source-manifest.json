@@ -1,0 +1,69 @@
+{
+  "archive_sha256": "f689ebcb7b1cefae5e27a110fb1c22e0ac05ec40d681319e689804b57e086765",
+  "files": {
+    "server.mjs": {
+      "bytes": 2462,
+      "sha256": "2a6f9170cf1a94813e3a545d1dda51b8b150eab76a974e7e331ea8857dd5751e"
+    },
+    "site-data.js": {
+      "bytes": 6382,
+      "sha256": "d190d82aa14d249577924316d664bc1a59fde046b9d156ea213bf6a91a483079"
+    },
+    "index.html": {
+      "bytes": 6124,
+      "sha256": "6b22d3c53fb3cd981283ecc265b6ae1da413e61c8f319b9440136f91fa6fba53"
+    },
+    "styles.css": {
+      "bytes": 29442,
+      "sha256": "8d20d257773fd69d40b330777ab2883824e3f0ff262338631d9b03aed15c1155"
+    },
+    "README.md": {
+      "bytes": 4279,
+      "sha256": "1c54ad35833d46fc9ca803052615aec550809d3eab1be5974b7804af9a2dd34c"
+    },
+    "package.json": {
+      "bytes": 381,
+      "sha256": "8977d4f080c1a7297718a2188f13b949eb44cb5fb0498ca3dd3d8e98ceb5a81e"
+    },
+    "mea-theme.css": {
+      "bytes": 15096,
+      "sha256": "7f8bbfc78e5f8d66834294d2c6f5f3b1b8fc2ef720668e45cf07eba9379d6e7f"
+    },
+    "app.js": {
+      "bytes": 42837,
+      "sha256": "842ad108749f044511c4a6308284dbcf9e9cb8d31bfb46f77bf066d71f014b1e"
+    },
+    "docs/qa-report.json": {
+      "bytes": 30545,
+      "sha256": "8ae33b3b529ef75ea147ec1fb1fde09365c6cb660bfa7393034fbc14d3cc9003"
+    },
+    "docs/CONTEUDO.md": {
+      "bytes": 4888,
+      "sha256": "5a892c0a65b472036f4cea3ef2b4a93d136b78b2ac081db2d4de081dcac9151d"
+    },
+    "docs/QA.md": {
+      "bytes": 1707,
+      "sha256": "89c7c1539800d5a06c637b3699f7b564d24d7c98050e7b1536fd7a8a77b4c2eb"
+    },
+    "docs/PUBLICACAO.md": {
+      "bytes": 1045,
+      "sha256": "50d0918b7d1ee108a49eac9206244073df4c7670cffd7a214fe8d0f867466a05"
+    },
+    "assets/jaqueline.webp": {
+      "bytes": 29868,
+      "sha256": "a29dc7a2269d07569673d1a45a3f01c45c71f0f3f97bdd8e03386c6cdc352146"
+    },
+    "assets/comunidade-mobile.webp": {
+      "bytes": 66212,
+      "sha256": "1a71e7db9c2aac8559251e8ae4bf4f19331f4b474c699868618fd0ee29fa41e9"
+    },
+    "assets/marca.webp": {
+      "bytes": 7768,
+      "sha256": "c31b240739ac79c50ea8070c76cac956baa28f66802d086c19078aa62b11f270"
+    },
+    "assets/comunidade-desktop.webp": {
+      "bytes": 103162,
+      "sha256": "dae807f823b295ba759485dede9a85597cd953b03d04162114710e47fb0740bf"
+    }
+  }
+}
