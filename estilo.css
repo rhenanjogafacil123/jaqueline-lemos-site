@@ -117,6 +117,12 @@ h2 em{color:var(--acento)}
 
 .formatura{padding-top:0}
 
+.obra{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.obra img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--raio);transition:transform .5s}
+.obra figure{overflow:hidden}
+.obra figure:hover img{transform:scale(1.03)}
+.obra figcaption{font-family:var(--serif);font-weight:500;font-size:1.3rem;padding:14px 4px 0}
+
 /* momentos */
 .mosaico{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .foto-item{position:relative;border-radius:var(--raio);overflow:hidden;cursor:zoom-in;aspect-ratio:4/3}
@@ -272,6 +278,9 @@ blockquote cite{display:block;font:600 .95rem var(--sans);color:var(--suave);mar
   /* no celular os cards e os momentos passam de lado */
   .fazer{grid-template-columns:1fr;gap:18px}
   .fazer img{aspect-ratio:16/10}
+  .obra{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -22px;padding:0 22px 6px;scroll-padding-left:22px;scrollbar-width:none}
+  .obra::-webkit-scrollbar{display:none}
+  .obra figure{flex:0 0 80%;scroll-snap-align:start}
   .cards,.mosaico{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -22px;padding:0 22px 6px;scroll-padding-left:22px;scrollbar-width:none}
   .cards::-webkit-scrollbar,.mosaico::-webkit-scrollbar{display:none}
   .cards .card,.mosaico .foto-item,.pessoas .pessoa{flex:0 0 82%;scroll-snap-align:start}
