@@ -81,16 +81,39 @@ h2 em{color:var(--acento)}
 .passos h3{font-weight:500;font-size:1.3rem}.passos p{color:var(--suave);margin-top:4px}
 
 /* nossa história */
-#historia{padding-bottom:0}
 .historia{display:grid;grid-template-columns:1.35fr 1fr;gap:48px;align-items:center}
 .historia > img{width:100%;height:auto;border-radius:28px}
-.numeros{list-style:none;display:flex;gap:34px;margin:24px 0 30px;color:var(--suave)}
-.numeros b{display:block;font-family:var(--serif);font-weight:500;font-size:1.9rem;line-height:1.2;color:var(--acento);white-space:nowrap}
 .artigo{display:flex;align-items:center;gap:20px;background:var(--creme);border-radius:var(--raio);padding:18px;transition:.3s}
 .artigo:hover{transform:translateY(-4px);box-shadow:var(--sombra-forte)}
 .artigo img{width:92px;height:auto;flex:none;border-radius:4px;box-shadow:0 6px 16px rgba(36,22,27,.18)}
 .artigo small{color:var(--suave);font-size:.9rem}
 .artigo b{display:block;font-family:var(--serif);font-weight:500;font-size:1.3rem;line-height:1.15;margin:4px 0 10px}
+
+/* a história em etapas */
+.linha{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);margin-top:54px}
+.linha li{position:relative;padding:30px 24px 0 0;border-top:2px solid var(--rosa)}
+.linha li::before{content:"";position:absolute;top:-9px;left:0;width:16px;height:16px;border-radius:50%;background:var(--acento);box-shadow:0 0 0 5px #fff}
+.linha b{font-family:var(--serif);font-weight:500;font-size:1.65rem;line-height:1.1;color:var(--acento)}
+.linha h3{font:600 1.05rem var(--sans);letter-spacing:0;margin:10px 0 4px}
+.linha p{color:var(--suave)}
+
+/* o que a gente faz */
+.fazer{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.fazer article{background:#fff;border-radius:var(--raio);overflow:hidden;transition:transform .3s,box-shadow .3s}
+.fazer article:hover{transform:translateY(-6px);box-shadow:var(--sombra-forte)}
+.fazer img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 45%}
+.fazer article > div{padding:22px 22px 26px}
+.fazer h3,.apoio li h3{font-weight:500;font-size:1.5rem;margin-bottom:8px}
+.fazer p,.apoio li p{color:var(--suave)}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+.chips li{background:var(--creme);border-radius:999px;padding:5px 13px;font-size:.9rem;font-weight:500}
+
+/* como o projeto se mantém */
+.apoio{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.apoio .conta{margin-bottom:26px}
+.apoio ul{list-style:none}
+.apoio li{padding:20px 0;border-bottom:1px solid var(--borda)}
+.apoio li:last-child{border:0}
 
 /* momentos */
 .mosaico{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
@@ -99,9 +122,8 @@ h2 em{color:var(--acento)}
 .foto-item .leg{position:absolute;inset:auto 0 0;padding:44px 16px 14px;background:linear-gradient(0deg,rgba(36,22,27,.78),transparent);color:#fff;font-weight:600;font-size:.95rem;text-align:left}
 
 /* palestras */
-.faixa{padding-top:0}
 .convite{display:grid;grid-template-columns:1fr 1fr;border-radius:28px;overflow:hidden;background:var(--creme)}
-.convite img{width:100%;height:320px;object-fit:cover;object-position:50% 22%;transition:transform .7s ease-out}
+.convite img{width:100%;height:320px;object-fit:cover;object-position:50% 0;transition:transform .7s ease-out}
 .convite .lado{position:relative;background:var(--creme);display:flex;flex-direction:column;justify-content:center;gap:18px;padding:36px 48px}
 .convite .lado > span:not(.seta){color:var(--suave);max-width:28em}
 .convite b{font-family:var(--serif);font-weight:400;font-size:clamp(1.8rem,3.2vw,2.6rem);line-height:1.08;letter-spacing:-.02em}
@@ -137,7 +159,10 @@ h2 em{color:var(--acento)}
 .ampliada .ant{left:20px}.ampliada .prox{right:20px}
 
 
-.gente blockquote{font-family:var(--serif);font-style:italic;font-size:1.45rem;line-height:1.3;color:var(--vinho);border-left:3px solid var(--acento);padding-left:22px}
+blockquote cite{display:block;font:600 .95rem var(--sans);color:var(--suave);margin-top:12px}
+.pessoas + .artigo{margin-top:26px;background:#fff;border:1px solid var(--borda)}
+.historia blockquote{margin-top:26px}
+.gente blockquote,.historia blockquote{font-family:var(--serif);font-style:italic;font-size:1.45rem;line-height:1.3;color:var(--vinho);border-left:3px solid var(--acento);padding-left:22px}
 .papel{background:#fff;border:1px solid var(--borda);border-radius:var(--raio);padding:24px 22px;transition:.3s}
 .papel:hover{transform:translateY(-5px);box-shadow:var(--sombra-forte)}
 .papel h3{font-weight:500;font-size:1.35rem;margin-bottom:8px}
@@ -219,11 +244,16 @@ h2 em{color:var(--acento)}
   .topo.aberto .menu{opacity:1;visibility:visible;transform:none}
   .abre-menu{display:flex}
   .mosaico,.pessoas,.cards{grid-template-columns:1fr 1fr}
+  .fazer{grid-template-columns:1fr 1fr}
   .colunas{grid-template-columns:1fr 1fr}
   .gente{grid-template-columns:1fr;gap:26px}
 }
 @media(max-width:860px){
-  .historia{grid-template-columns:1fr;gap:26px}
+  .historia,.apoio{grid-template-columns:1fr;gap:26px}
+  .linha{grid-template-columns:1fr;margin-top:36px;border-left:2px solid var(--rosa);margin-left:8px}
+  .linha li{border:0;padding:0 0 26px 28px}
+  .linha li:last-child{padding-bottom:0}
+  .linha li::before{top:5px;left:-9px}
   section{padding:58px 0}
   .abertura{display:flex;flex-direction:column-reverse;height:auto;min-height:0;padding:0 0 34px}
   .foto-abertura{height:auto;aspect-ratio:1/1;max-height:62vh;width:100%;border-radius:0 0 0 44px}
@@ -241,6 +271,8 @@ h2 em{color:var(--acento)}
   .abertura .btn{flex:1;padding:15px 10px;font-size:.98rem}
   .cabeca{margin-bottom:20px}
   /* no celular os cards e os momentos passam de lado */
+  .fazer{grid-template-columns:1fr;gap:18px}
+  .fazer img{aspect-ratio:16/10}
   .cards,.mosaico{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -22px;padding:0 22px 6px;scroll-padding-left:22px;scrollbar-width:none}
   .cards::-webkit-scrollbar,.mosaico::-webkit-scrollbar{display:none}
   .cards .card,.mosaico .foto-item,.pessoas .pessoa{flex:0 0 82%;scroll-snap-align:start}
