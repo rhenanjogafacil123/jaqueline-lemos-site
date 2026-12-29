@@ -226,10 +226,12 @@ window.cardPessoa = function (p, i) {
    Ponha o arquivo na pasta "fotos" e acrescente uma linha.
    ========================================================= */
 window.GALERIA = [
-  { foto: "fotos/acao-social.jpg", legenda: "Juntas" },
-  { foto: "fotos/encontro.jpg", legenda: "Encontro do projeto" },
-  { foto: "fotos/piquenique.jpg", legenda: "Piquenique no Parque Lage" },
-  { foto: "fotos/roda.jpg", legenda: "Roda de conversa" }
+  { foto: "fotos/camisas.jpg", legenda: "Juntas, de camisa rosa", pos: "50% 30%" },
+  { foto: "fotos/turma-painel.jpg", legenda: "Encontro do projeto", pos: "50% 70%" },
+  { foto: "fotos/turma-certificado.jpg", legenda: "Turma reunida", pos: "50% 40%" },
+  { foto: "fotos/mesa.jpg", legenda: "Mesa de comunhão", pos: "50% 62%" },
+  { foto: "fotos/gratidao.jpg", legenda: "Festa da gratidão", pos: "50% 48%" },
+  { foto: "fotos/encontro.jpg", legenda: "Mulheres do projeto", pos: "50% 25%" }
 ];
 /* ---------- ajudantes ---------- */
 window.zap = function (texto) {

@@ -81,6 +81,15 @@
     </div>
   </section>
 
+  <section class="formatura">
+    <div class="wrap">
+      <div class="convite surge">
+        <img src="fotos/certificados.jpg" style="object-position:50% 35%" loading="lazy" alt="Mulheres sorrindo, mostrando os certificados">
+        <span class="lado"><b>Aprender, concluir e comemorar juntas</b><span>Entrega de certificados a uma das turmas do projeto.</span></span>
+      </div>
+    </div>
+  </section>
+
   <section id="tratamento" class="creme">
     <div class="wrap">
       <div class="cabeca surge"><div><h2>Tratamento para <em>se cuidar.</em></h2><p>Encontros presenciais, sozinha ou em grupo. Um lugar para falar e ser ouvida, sem julgamento.</p></div></div>
@@ -112,9 +121,9 @@
     <div class="wrap">
       <div class="cabeca surge"><div><h2>O que a gente <em>faz.</em></h2><p>Apoio, vínculo e autoestima para mulheres jovens e adultas, também para quem vive uma situação difícil.</p></div></div>
       <div class="fazer">
-        <article class="surge"><img src="fotos/roda.jpg" loading="lazy" alt="Conversa diante do painel do Mulheres em Ação"><div><h3>Rodas e palestras</h3><p>Os temas saem da vida real, e as participantes também sugerem.</p><ul class="chips"><li>Casamento</li><li>Educação financeira</li><li>Educação sexual</li><li>Beleza e bem-estar</li><li>Leitura</li><li>Gastronomia</li></ul></div></article>
-        <article class="surge"><img src="fotos/beleza.jpg" loading="lazy" alt="Mãos arrumam o cabelo de uma mulher com presilhas coloridas"><div><h3>Dias de ação social</h3><p>Cada mulher oferece o que sabe fazer para ajudar outra.</p><ul class="chips"><li>Cabelo</li><li>Unhas</li><li>Sobrancelha</li><li>Exame de vista</li><li>Medição de pressão</li><li>Documentos</li><li>Costura e bordado</li></ul></div></article>
-        <article class="surge"><img src="fotos/piquenique.jpg" loading="lazy" alt="Mulheres de mãos dadas num piquenique do projeto"><div><h3>Passeios</h3><p>Primeiro volta a autoestima. Depois, a vontade de sair, rir e conviver.</p><ul class="chips"><li>Penedo</li><li>Parque Lage</li></ul></div></article>
+        <article class="surge"><img src="fotos/roda-cadeiras.jpg" loading="lazy" alt="Mulheres sentadas em roda, ouvindo, diante do painel do projeto"><div><h3>Rodas e palestras</h3><p>Os temas saem da vida real, e as participantes também sugerem.</p><ul class="chips"><li>Casamento</li><li>Educação financeira</li><li>Educação sexual</li><li>Beleza e bem-estar</li><li>Leitura</li><li>Gastronomia</li></ul></div></article>
+        <article class="surge"><img src="fotos/praca.jpg" loading="lazy" alt="Fila de pessoas numa ação à noite na praça"><div><h3>Dias de ação social</h3><p>Cada mulher oferece o que sabe fazer para ajudar outra.</p><ul class="chips"><li>Cabelo</li><li>Unhas</li><li>Sobrancelha</li><li>Exame de vista</li><li>Medição de pressão</li><li>Documentos</li><li>Costura e bordado</li></ul></div></article>
+        <article class="surge"><img src="fotos/piquenique-novo.jpg" style="object-position:50% 78%" loading="lazy" alt="Mulheres num piquenique ao ar livre, entre coqueiros"><div><h3>Passeios</h3><p>Primeiro volta a autoestima. Depois, a vontade de sair, rir e conviver.</p><ul class="chips"><li>Penedo</li><li>Parque Lage</li></ul></div></article>
       </div>
     </div>
   </section>
@@ -150,7 +159,7 @@
   <section id="palestras">
     <div class="wrap">
       <a class="convite surge" href="curso.html?c=palestras">
-        <img src="fotos/palestra.jpg" loading="lazy" alt="Palestra do Mulheres em Ação, com a marca do projeto no telão">
+        <img src="fotos/auditorio.jpg" style="object-position:50% 70%" loading="lazy" alt="Auditório cheio num evento do Mulheres em Ação">
         <span class="lado"><b>Leve o projeto ao seu grupo</b><span>Palestras sobre autoestima e saúde emocional para empresas, escolas, igrejas e grupos de mulheres.</span><span class="seta">Palestras e eventos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
       </a>
     </div>
@@ -220,7 +229,7 @@
   var fotos = GALERIA.filter(function(g){ return g.foto; });
   mosaico.innerHTML = fotos.map(function(g, i){
     return '<button class="foto-item surge" data-i="' + i + '" aria-label="Ampliar: ' + g.legenda + '">' +
-      '<img src="' + g.foto + '" alt="' + g.legenda + '" loading="lazy"><span class="leg">' + g.legenda + '</span></button>';
+      '<img src="' + g.foto + '" alt="' + g.legenda + '" style="object-position:' + (g.pos || "50% 50%") + '" loading="lazy"><span class="leg">' + g.legenda + '</span></button>';
   }).join("");
 
   var dlg = document.getElementById("ampliada"), atual = 0;

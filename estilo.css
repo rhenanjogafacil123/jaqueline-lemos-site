@@ -115,9 +115,11 @@ h2 em{color:var(--acento)}
 .apoio li{padding:20px 0;border-bottom:1px solid var(--borda)}
 .apoio li:last-child{border:0}
 
+.formatura{padding-top:0}
+
 /* momentos */
-.mosaico{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.foto-item{position:relative;border-radius:var(--raio);overflow:hidden;cursor:zoom-in;aspect-ratio:3/4}
+.mosaico{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.foto-item{position:relative;border-radius:var(--raio);overflow:hidden;cursor:zoom-in;aspect-ratio:4/3}
 .foto-item img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease-out}
 .foto-item .leg{position:absolute;inset:auto 0 0;padding:44px 16px 14px;background:linear-gradient(0deg,rgba(36,22,27,.78),transparent);color:#fff;font-weight:600;font-size:.95rem;text-align:left}
 
@@ -274,7 +276,7 @@ blockquote cite{display:block;font:600 .95rem var(--sans);color:var(--suave);mar
   .cards,.mosaico{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -22px;padding:0 22px 6px;scroll-padding-left:22px;scrollbar-width:none}
   .cards::-webkit-scrollbar,.mosaico::-webkit-scrollbar{display:none}
   .cards .card,.mosaico .foto-item,.pessoas .pessoa{flex:0 0 82%;scroll-snap-align:start}
-  .mosaico .foto-item{flex-basis:66%}
+  .mosaico .foto-item{flex-basis:84%}
   .convite{grid-template-columns:1fr}
   .convite img{height:220px}
   .convite .lado{padding:26px 24px 30px;gap:12px}
