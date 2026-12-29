@@ -83,7 +83,7 @@
   var id = new URLSearchParams(location.search).get("c");
   var c = CURSOS.filter(function(x){ return x.id === id; })[0] || CURSOS[0];
   var I = ICONES, online = c.modalidade === "online";
-  var mod = modalidadeCurso(c), acao = acaoCurso(c), cta = acao.texto, valor = c.preco || "Valor pelo WhatsApp";
+  var mod = modalidadeCurso(c), acao = acaoCurso(c), cta = acao.texto;
 
   document.title = c.titulo + " · Mulheres em Ação";
   document.querySelector(".voltar").innerHTML = I.volta + "Voltar";
@@ -105,7 +105,7 @@
   if (!c.temas.length) document.getElementById("temas").hidden = true;
   var link = acao.link;
   document.getElementById("ficha").innerHTML = '<div class="ficha-foto">' + fotoCurso(c) + '</div>' +
-    '<div class="dentro"><p class="ficha-preco"><small>Investimento</small>' + valor + '</p><dl>' + c.ficha.map(function(f){ return "<div><dt>" + f[0] + "</dt><dd>" + f[1] + "</dd></div>"; }).join("") + '</dl>' +
+    '<div class="dentro"><dl>' + c.ficha.map(function(f){ return "<div><dt>" + f[0] + "</dt><dd>" + f[1] + "</dd></div>"; }).join("") + '</dl>' +
     '<a class="btn btn-cheio" href="' + link + '" target="_blank" rel="noopener">' + I.zap + cta + '</a>' +
     '</div>';
 
@@ -116,7 +116,7 @@
   document.getElementById("zap-barra").textContent = cta;
   document.getElementById("zap-flutua").innerHTML = I.zap;
   document.getElementById("barra-titulo").textContent = c.titulo;
-  document.getElementById("barra-mod").textContent = valor;
+  document.getElementById("barra-mod").textContent = mod;
 
   var outros = CURSOS.filter(function(x){ return x.id !== c.id; })
     .sort(function(a, b){ return (b.caminho === c.caminho) - (a.caminho === c.caminho); })

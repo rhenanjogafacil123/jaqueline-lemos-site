@@ -2,8 +2,7 @@
    CURSOS E ENCONTROS — edite aqui. O site inteiro lê esta lista.
    caminho: "cursos", "tratamento" ou "palestras" (é o filtro da página inicial)
    modalidade: "online", "presencial" ou "" (quando ainda não foi confirmada)
-   preco: valor do curso, ex.: "12x de R$ 00,00". Vazio mostra "Valor pelo WhatsApp".
-   comprar: link de pagamento. Com ele, o botão vira "Comprar agora"; sem ele, a inscrição vai para o WhatsApp.
+   O site não mostra preço nem fala de pagamento.
    breve: true  → aparece como "Em breve" e o botão vira "Entrar na lista"
    Tudo marcado "Consulte" ainda falta confirmar com a Jaqueline.
    ========================================================= */
@@ -23,7 +22,6 @@ window.CURSOS = [
     chave: "PSI",
     resumo: "Estude o inconsciente e a escuta clínica, no seu ritmo. Para crescer na vida pessoal e na profissão.",
     meta: ["Aulas online", "No seu ritmo"],
-    preco: "",
     paraQuem: [
       "Quem quer entender melhor a própria história e o próprio jeito de reagir.",
       "Quem já escuta pessoas no dia a dia e quer fazer isso com mais base.",
@@ -49,7 +47,6 @@ window.CURSOS = [
     chave: "NEURO",
     resumo: "Entenda como o cérebro funciona, com linguagem simples, e use isso em casa e no trabalho.",
     meta: ["Aulas online", "No seu ritmo"],
-    preco: "",
     paraQuem: [
       "Quem tem curiosidade sobre como a mente e o cérebro funcionam.",
       "Educadoras, mães e cuidadoras que querem entender melhor o comportamento.",
@@ -65,7 +62,7 @@ window.CURSOS = [
     ficha: [["Modalidade", "Online"], ["Duração", "Consulte"], ["Certificado", "Consulte"]]
   },
   /* os três abaixo vieram do artigo e do áudio da Jaqueline (29/12/2026).
-     FALTA confirmar: programa, formato, duração, certificado e valor. */
+     FALTA confirmar: programa, formato, duração, e certificado. */
   {
     id: "lideranca-feminina",
     foto: "fotos/lideranca.jpg", fotoAlt: "Mulher caminha sorrindo, confiante", fotoPos: "50% 40%",
@@ -73,7 +70,6 @@ window.CURSOS = [
     titulo: "Liderança Feminina", chave: "LIDERANCA",
     resumo: "Para a mulher que quer ganhar voz, decidir com segurança e conduzir outras pessoas.",
     meta: ["Turmas pelo WhatsApp"],
-    preco: "",
     paraQuem: ["Quem quer se posicionar com mais segurança.", "Quem já conduz um grupo, uma equipe ou um projeto.", "Quem quer dar o primeiro passo para liderar."],
     temas: [],
     ficha: [["Formato", "Consulte"], ["Duração", "Consulte"], ["Certificado", "Consulte"]]
@@ -85,7 +81,6 @@ window.CURSOS = [
     titulo: "Independência Emocional", chave: "EMOCIONAL",
     resumo: "Entenda o que você sente e aprenda a não depender da aprovação dos outros.",
     meta: ["Turmas pelo WhatsApp"],
-    preco: "",
     paraQuem: ["Quem vive para agradar e esquece de si.", "Quem quer entender melhor as próprias emoções.", "Quem está recomeçando e quer se fortalecer."],
     temas: [],
     ficha: [["Formato", "Consulte"], ["Duração", "Consulte"], ["Certificado", "Consulte"]]
@@ -97,7 +92,6 @@ window.CURSOS = [
     titulo: "Design de Unhas", chave: "UNHAS",
     resumo: "Aprenda uma profissão e comece a ter a sua própria renda.",
     meta: ["Turmas pelo WhatsApp"],
-    preco: "",
     paraQuem: ["Quem quer aprender uma profissão.", "Quem busca uma renda própria.", "Quem já faz unhas e quer melhorar."],
     temas: [],
     ficha: [["Formato", "Consulte"], ["Duração", "Consulte"], ["Certificado", "Consulte"]]
@@ -113,7 +107,6 @@ window.CURSOS = [
     chave: "MAES",
     resumo: "Quatro encontros para ser ouvida, trocar com outras mães e cuidar de quem cuida.",
     meta: ["4 encontros", "Em grupo"],
-    preco: "",
     paraQuem: [
       "Mães de crianças atípicas que sentem que estão sempre por último.",
       "Quem precisa de um lugar para falar sem ser julgada.",
@@ -138,7 +131,6 @@ window.CURSOS = [
     chave: "RODA",
     resumo: "Um círculo seguro para falar e ouvir outras mulheres. Cada uma no seu tempo.",
     meta: ["Em grupo", "Datas no WhatsApp"],
-    preco: "",
     paraQuem: [
       "Mulheres que querem falar e ser ouvidas.",
       "Quem está passando por um momento difícil e não quer passar sozinha.",
@@ -162,7 +154,6 @@ window.CURSOS = [
     chave: "ATENDIMENTO",
     resumo: "Sessões de psicanálise só para você, com hora marcada e no seu ritmo.",
     meta: ["Individual", "Com hora marcada"],
-    preco: "",
     paraQuem: [
       "Quem sente que algo se repete e não sabe por quê.",
       "Quem carrega muito sozinha e quer um espaço só seu.",
@@ -186,7 +177,6 @@ window.CURSOS = [
     chave: "PALESTRA",
     resumo: "Leve uma conversa sobre saúde emocional ao seu grupo.",
     meta: ["Para grupos", "Sob convite"],
-    preco: "",
     paraQuem: [
       "Grupos de mulheres, escolas, igrejas e empresas.",
       "Eventos que querem falar de saúde emocional com cuidado.",
@@ -247,13 +237,12 @@ window.zap = function (texto) {
 };
 window.zapCurso = function (c) {
   var t = c.breve ? "quero entrar na lista de interesse de " + c.titulo
-    : c.caminho === "cursos" ? "quero me inscrever no curso " + c.titulo + ". Pode me passar o valor e a próxima turma?"
-    : "quero saber mais sobre " + c.titulo + ". Pode me passar valor e datas?";
+    : c.caminho === "cursos" ? "quero me inscrever no curso " + c.titulo + ". Pode me contar sobre a próxima turma?"
+    : "quero saber mais sobre " + c.titulo + ". Pode me passar as datas?";
   return window.zap("Olá! Vim pelo site e " + t + " [" + c.chave + "]");
 };
-/* botão principal: compra direta quando houver link de pagamento */
+/* botão principal de cada card */
 window.acaoCurso = function (c) {
-  if (c.comprar) return { texto: "Comprar agora", link: c.comprar };
   return { texto: c.breve ? "Entrar na lista" : c.caminho === "cursos" ? "Quero me inscrever" : c.id === "atendimento" ? "Quero agendar" : c.caminho === "palestras" ? "Quero levar ao meu grupo" : "Quero participar", link: window.zapCurso(c) };
 };
 window.modalidadeCurso = function (c) { return { online: "Online", presencial: "Presencial" }[c.modalidade] || ""; };
@@ -276,7 +265,6 @@ window.cardCurso = function (c) {
   return '<article class="card surge"><a class="card-foto" href="' + pag + '" tabindex="-1" aria-hidden="true">' + window.fotoCurso(c) + (mod ? '<span class="selo">' + mod + '</span>' : '') + '</a>' +
     '<div class="card-corpo"><h3><a href="' + pag + '">' + c.titulo + '</a></h3><p>' + c.resumo + '</p>' +
     '<ul class="meta">' + c.meta.map(function (m) { return '<li>' + m + '</li>'; }).join("") + '</ul>' +
-    '<p class="preco">' + (c.preco || "Valor pelo WhatsApp") + '</p>' +
     '<div class="card-acoes"><a class="btn btn-cheio btn-pequeno" href="' + acao.link + '" target="_blank" rel="noopener">' + acao.texto + '</a>' +
     '<a class="seta" href="' + pag + '" aria-label="Detalhes de ' + c.titulo + '">Detalhes ' + I.seta + '</a></div></div></article>';
 };

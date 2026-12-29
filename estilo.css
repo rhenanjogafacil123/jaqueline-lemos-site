@@ -68,7 +68,7 @@ h2 em{color:var(--acento)}
 .card-corpo > p{color:var(--suave)}
 .meta{list-style:none;display:flex;flex-wrap:wrap;gap:4px 16px;margin:12px 0 16px;font-size:.92rem;color:var(--suave)}
 .meta li::before{content:"✓";color:var(--acento);font-weight:700;margin-right:6px}
-.card-corpo > .preco{margin-top:auto;padding-top:14px;border-top:1px solid var(--borda);color:var(--texto);font-weight:600}
+.card-acoes{margin-top:auto !important;padding-top:16px;border-top:1px solid var(--borda)}
 .card-acoes{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px;flex-wrap:wrap}
 .ajuda{background:var(--acento);color:#fff;border:0;justify-content:center;align-items:flex-start;padding:34px 30px;gap:14px}
 .ajuda h3{font-size:1.9rem;margin:0}.ajuda p{color:#f6e3e6}
@@ -167,8 +167,6 @@ blockquote cite{display:block;font:600 .95rem var(--sans);color:var(--suave);mar
 .papel:hover{transform:translateY(-5px);box-shadow:var(--sombra-forte)}
 .papel h3{font-weight:500;font-size:1.35rem;margin-bottom:8px}
 .duvidas .conta{margin:12px 0 22px}
-.ficha-preco{font-family:var(--serif);font-size:1.5rem;margin-bottom:10px}
-.ficha-preco small{display:block;font-family:var(--sans);font-size:.9rem;color:var(--suave)}
 .modulos[hidden]{display:none}
 
 /* dúvidas */
@@ -299,8 +297,8 @@ blockquote cite{display:block;font:600 .95rem var(--sans);color:var(--suave);mar
   [data-lista="cursos"] .card h3{font-size:1.25rem}
   [data-lista="cursos"] .card-corpo > p{font-size:.95rem;line-height:1.45}
   [data-lista="cursos"] .meta{display:none}
-  [data-lista="cursos"] .card-corpo > .preco{margin-top:12px;padding-top:10px}
-  [data-lista="cursos"] .card-acoes{margin-top:10px}
+  [data-lista="cursos"] .card-acoes{padding-top:12px}
+  [data-lista="cursos"] .card-corpo > p{margin-bottom:12px}
 }
 /* movimento */
 @keyframes entrar{from{opacity:0;translate:0 26px}to{opacity:1;translate:0 0}}
