@@ -50,9 +50,9 @@
   <section class="abertura">
     <div class="texto">
       <h1>Permita-se <em>ser curada.</em></h1>
-      <p>Um projeto de mulheres para mulheres.</p>
+      <p>O Mulheres em Ação é um projeto de mulheres para mulheres. Aqui você faz cursos, cuida da sua saúde emocional e encontra uma rede de apoio.</p>
       <div class="acoes">
-        <a class="btn btn-cheio" href="#cursos">Quero estudar</a>
+        <a class="btn btn-cheio" href="#cursos">Ver os cursos</a>
         <a class="btn btn-contorno" href="#tratamento">Quero me cuidar</a>
       </div>
     </div>
@@ -65,22 +65,48 @@
   <!-- fotos e textos dos cards: lista CURSOS no cursos.js -->
   <section id="cursos">
     <div class="wrap">
-      <div class="cabeca surge"><h2>Cursos</h2><span>Para aprender · online</span></div>
-      <div class="cards dois" data-lista="cursos"></div>
+      <div class="cabeca surge"><div><h2>Cursos para <em>crescer.</em></h2><p>Aprenda algo novo, mude de profissão ou entenda melhor você mesma. Escolha o curso e garanta a sua vaga.</p></div></div>
+      <div class="cards" data-lista="cursos"></div>
+    </div>
+  </section>
+
+  <template id="ajuda"><article class="card ajuda surge"><h3>Não sabe por onde começar?</h3><p>Conte o que você procura. A gente ajuda você a escolher.</p><a class="btn btn-claro btn-pequeno" href="#" data-zap="Olá! Não sei qual curso escolher. Pode me ajudar?">Me ajuda a escolher</a></article></template>
+
+  <section class="passos-sec">
+    <div class="wrap passos">
+      <div class="surge"><b>1</b><h3>Escolha</h3><p>Veja os detalhes do curso que combina com você.</p></div>
+      <div class="surge"><b>2</b><h3>Fale com a gente</h3><p>A mensagem já vai pronta com o nome do curso.</p></div>
+      <div class="surge"><b>3</b><h3>Garanta a vaga</h3><p>Combine o pagamento e a data da turma.</p></div>
     </div>
   </section>
 
   <section id="tratamento" class="creme">
     <div class="wrap">
-      <div class="cabeca surge"><h2>Tratamento</h2><span>Para se cuidar · presencial</span></div>
+      <div class="cabeca surge"><div><h2>Tratamento para <em>se cuidar.</em></h2><p>Encontros presenciais, sozinha ou em grupo. Um lugar para falar e ser ouvida, sem julgamento.</p></div></div>
       <div class="cards" data-lista="tratamento"></div>
+    </div>
+  </section>
+
+  <!-- números e história: do artigo da Jaqueline na Revista Barbante nº 101 (22/06/2025) -->
+  <section id="historia">
+    <div class="wrap historia">
+      <img class="surge" src="fotos/roda-do-abraco.jpg" width="1400" height="1050" loading="lazy" alt="Mulheres em roda, cada uma abraçando a si mesma, num encontro do projeto">
+      <div class="surge">
+        <h2>Nasceu numa <em>roda de amigas.</em></h2>
+        <p class="conta">Em 2020, um grupo de amigas começou a se reunir para apoiar uma delas num momento difícil. As conversas fizeram bem a todas, e a roda cresceu. Hoje são cursos, tratamento, passeios e ações sociais, com o trabalho de voluntárias.</p>
+        <ul class="numeros"><li><b>2020</b>o começo</li><li><b>cerca de 200</b>mulheres atendidas</li></ul>
+        <a class="artigo" href="https://revistabarbante.com.br/wp-content/uploads/2025/06/completabarbante22062025.pdf#page=109" target="_blank" rel="noopener">
+          <img src="fotos/revista-barbante.jpg" loading="lazy" alt="Capa da Revista Barbante, edição 101">
+          <span><small>Revista Barbante, nº 101</small><b>Nossa história virou artigo</b><span class="seta">Ler na página 108 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+        </a>
+      </div>
     </div>
   </section>
 
   <!-- para trocar as fotos: pasta "fotos" e lista GALERIA no cursos.js -->
   <section id="momentos">
     <div class="wrap">
-      <div class="cabeca surge"><h2>Momentos</h2><a class="seta" href="https://www.instagram.com/mulheres_emacaooficial/" target="_blank" rel="noopener">Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      <div class="cabeca surge"><div><h2>Momentos <em>do projeto.</em></h2><p>Passeios, encontros e rodas de conversa.</p></div><a class="seta" href="https://www.instagram.com/mulheres_emacaooficial/" target="_blank" rel="noopener">Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
       <div class="mosaico" id="mosaico"></div>
     </div>
   </section>
@@ -96,8 +122,8 @@
   <section id="palestras" class="faixa">
     <div class="wrap">
       <a class="convite surge" href="curso.html?c=palestras">
-        <img src="fotos/palestra.jpg" loading="lazy" alt="Mulheres sentadas em roda num encontro do projeto">
-        <span class="lado"><b>Leve o projeto ao seu grupo</b><span class="seta">Palestras e eventos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+        <img src="fotos/palestra.jpg" loading="lazy" alt="Palestra do Mulheres em Ação, com a marca do projeto no telão">
+        <span class="lado"><b>Leve o projeto ao seu grupo</b><span>Palestras sobre autoestima e saúde emocional para empresas, escolas, igrejas e grupos de mulheres.</span><span class="seta">Palestras e eventos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
       </a>
     </div>
   </section>
@@ -105,13 +131,13 @@
   <!-- cada pessoa da lista EQUIPE (cursos.js) com nome e foto vira um card aqui -->
   <section id="equipe" class="creme">
     <div class="wrap">
-      <div class="cabeca surge"><h2>Quem somos</h2><a class="seta" href="#" data-zap="Olá! Sou profissional e quero fazer parte da equipe do Mulheres em Ação.">Quero fazer parte <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      <div class="cabeca surge"><div><h2>Mulheres que <em>cuidam com você.</em></h2><p>Os cursos, o tratamento e as ações são feitos por uma equipe.</p></div><a class="seta" href="#" data-zap="Olá! Sou profissional e quero fazer parte da equipe do Mulheres em Ação.">Quero fazer parte <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
       <div class="gente">
         <article class="presidente surge">
           <img src="jaqueline-consultorio.jpg" loading="lazy" alt="Jaqueline Lemos sorrindo">
-          <div><small>Presidente do projeto</small><h3>Jaqueline Lemos</h3><p>Psicanalista. Conduz o projeto ao lado da equipe.</p></div>
+          <div><small>Presidente do projeto</small><h3>Jaqueline Lemos</h3><p>Psicanalista e presidente do Mulheres em Ação. Conduz o projeto ao lado de uma equipe de voluntárias.</p></div>
         </article>
-        <ul class="funcoes surge" id="funcoes" aria-label="Quem faz o projeto"></ul>
+        <blockquote class="surge">“Escutar não é o mesmo que aconselhar. É abrir espaço para a pessoa se ouvir.”</blockquote>
       </div>
       <div class="pessoas" id="lista-equipe"></div>
     </div>
@@ -119,11 +145,13 @@
 
   <section id="duvidas" class="duvidas">
     <div class="wrap">
-      <h2 class="surge">Dúvidas</h2>
+      <div class="surge"><h2>Perguntas <em>frequentes.</em></h2><p class="conta">Outra dúvida? Pergunte pra gente.</p><a class="btn btn-contorno" href="#" data-zap="Olá! Tenho uma dúvida sobre o Mulheres em Ação.">Perguntar no WhatsApp</a></div>
       <div class="acordeao surge">
-        <details><summary>Curso ou tratamento?</summary><p>No curso você estuda. No tratamento você é ouvida. Um não substitui o outro.</p></details>
-        <details><summary>É online ou presencial?</summary><p>Os cursos são online. O tratamento e as palestras são presenciais.</p></details>
-        <details><summary>Quanto custa e onde é?</summary><p>Valores, datas e local vão pelo WhatsApp.</p></details>
+        <details open><summary>Como eu compro um curso?</summary><p>Toque em “Quero me inscrever”. A mensagem já vai pronta no WhatsApp, e a equipe passa valor, forma de pagamento e a próxima turma.</p></details>
+        <details><summary>Qual a diferença entre curso e tratamento?</summary><p>No curso você estuda um tema. No tratamento você é ouvida, em atendimento individual ou em grupo. Um não substitui o outro.</p></details>
+        <details><summary>É online ou presencial?</summary><p>Psicanálise Clínica e Neurociência são online. O tratamento e as palestras são presenciais. Nos outros cursos, confirme o formato com a equipe.</p></details>
+        <details><summary>Tem certificado?</summary><p>Pergunte no WhatsApp o que cada curso oferece.</p></details>
+        <details><summary>Onde são os encontros?</summary><p>O local e as datas são enviados pelo WhatsApp.</p></details>
       </div>
     </div>
   </section>
@@ -132,10 +160,13 @@
 
 <footer class="rodape-site">
   <div class="wrap">
-    <b>Mulheres em Ação</b>
-    <a href="#" data-zap="Olá! Vim pelo site do Mulheres em Ação.">(21) 98122-1802</a>
-    <a href="https://www.instagram.com/mulheres_emacaooficial/" target="_blank" rel="noopener">@mulheres_emacaooficial</a>
-    <small>Organização sem fins lucrativos · Algumas imagens são ilustrativas.</small>
+    <div class="colunas">
+      <div><b>Mulheres em Ação</b><p>Permita-se ser curada.</p></div>
+      <div><h4>Cursos</h4><a href="curso.html?c=psicanalise-clinica">Psicanálise Clínica</a><a href="curso.html?c=neurociencia">Neurociência</a><a href="curso.html?c=lideranca-feminina">Liderança Feminina</a><a href="curso.html?c=independencia-emocional">Independência Emocional</a><a href="curso.html?c=unhas">Design de Unhas</a></div>
+      <div><h4>Tratamento</h4><a href="curso.html?c=atendimento">Atendimento individual</a><a href="curso.html?c=maes-atipicas">Mães atípicas</a><a href="curso.html?c=rodas-de-conversa">Rodas de conversa</a><a href="curso.html?c=palestras">Palestras</a></div>
+      <div><h4>Contato</h4><a href="#" data-zap="Olá! Vim pelo site do Mulheres em Ação.">(21) 98122-1802</a><a href="https://www.instagram.com/mulheres_emacaooficial/" target="_blank" rel="noopener">@mulheres_emacaooficial</a></div>
+    </div>
+    <small>© Mulheres em Ação · Organização sem fins lucrativos · Algumas imagens são ilustrativas.</small>
   </div>
 </footer>
 
@@ -144,11 +175,9 @@
 <script>
 (function(){
   document.querySelectorAll("[data-lista]").forEach(function(el){
-    el.innerHTML = CURSOS.filter(function(c){ return c.caminho === el.dataset.lista; }).map(cardCurso).join("");
+    el.innerHTML = CURSOS.filter(function(c){ return c.caminho === el.dataset.lista; }).map(cardCurso).join("") + (el.dataset.lista === "cursos" ? document.getElementById("ajuda").innerHTML : "");
   });
-  var comNome = EQUIPE.filter(function(p){ return p.nome !== "Nome da profissional"; });
-  document.getElementById("lista-equipe").innerHTML = comNome.map(cardPessoa).join("");
-  document.getElementById("funcoes").innerHTML = EQUIPE.filter(function(p){ return comNome.indexOf(p) < 0; }).map(function(p){ return "<li>" + p.funcao + "</li>"; }).join("");
+  document.getElementById("lista-equipe").innerHTML = EQUIPE.map(cardPessoa).join("");
   document.querySelector(".zap-flutua").innerHTML = ICONES.zap;
   /* links antigos seguem valendo */
   var novo = { "#online": "cursos", "#caminhos": "cursos", "#presencial": "tratamento", "#presencial-cursos": "tratamento", "#jaqueline": "equipe" }[location.hash];
@@ -184,6 +213,7 @@
   dlg.addEventListener("click", function(e){ if (e.target === dlg) dlg.close(); });
   dlg.addEventListener("keydown", function(e){ if (e.key === "ArrowLeft") passo(-1); if (e.key === "ArrowRight") passo(1); });
 
+  document.querySelectorAll(".ajuda [data-zap]").forEach(function(a){ a.href = zap(a.dataset.zap); a.target = "_blank"; a.rel = "noopener"; });
   observarSurgir();
 })();
 </script>

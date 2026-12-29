@@ -48,6 +48,10 @@
             <div class="modulos" id="temas"></div>
             <p style="color:var(--suave);font-size:.9rem;margin-top:16px" id="nota-temas"></p>
           </div>
+          <div class="bloco">
+            <h2>Quem realiza</h2>
+            <p class="lead">O Mulheres em Ação, um projeto feito por uma equipe de mulheres. No WhatsApp a gente conta quem vai receber você.</p>
+          </div>
         </div>
       </div>
       <aside class="ficha" id="ficha"></aside>
@@ -66,7 +70,7 @@
 
 <footer class="rodape-site">
   <div class="wrap">
-    <b>Mulheres em Ação</b><a href="index.html">Voltar ao início</a><small>Organização sem fins lucrativos · Algumas imagens são ilustrativas.</small>
+    <b>Mulheres em Ação</b> <a href="index.html">Voltar ao início</a><small>Organização sem fins lucrativos · Algumas imagens são ilustrativas.</small>
   </div>
 </footer>
 
@@ -78,29 +82,29 @@
   var id = new URLSearchParams(location.search).get("c");
   var c = CURSOS.filter(function(x){ return x.id === id; })[0] || CURSOS[0];
   var I = ICONES, online = c.modalidade === "online";
-  var mod = online ? "Online" : "Presencial";
-  var cta = c.breve ? "Entrar na lista" : "Quero saber mais";
+  var mod = modalidadeCurso(c), acao = acaoCurso(c), cta = acao.texto, valor = c.preco || "Valor pelo WhatsApp";
 
   document.title = c.titulo + " · Mulheres em Ação";
   document.querySelector(".voltar").innerHTML = I.volta + "Voltar";
   document.getElementById("etiquetas").innerHTML =
-    '<span class="badge ' + c.modalidade + '"><i></i>' + mod + '</span>' +
+    (mod ? '<span class="badge"><i></i>' + mod + '</span>' : '') +
     '<span class="badge" style="color:var(--dourado)">' + c.area + ' · ' + c.tipo + '</span>' +
     (c.breve ? '<span class="badge breve" style="position:static">Em breve</span>' : '');
   document.getElementById("titulo").textContent = c.titulo;
   document.getElementById("resumo").textContent = c.resumo;
   document.getElementById("para-quem").innerHTML = c.paraQuem.slice(0, 3).map(function(t){ return "<li>" + t + "</li>"; }).join("");
-  document.getElementById("titulo-temas").textContent = online ? "O que você vai estudar" : "Como funciona";
+  document.getElementById("titulo-temas").textContent = c.caminho === "cursos" ? "O que você vai estudar" : "Como funciona";
   document.getElementById("temas").innerHTML = c.temas.map(function(t, i){
-    return '<div class="modulo"><span class="n">' + String(i + 1).padStart(2, "0") + '</span><div><h3>' + t[0] + '</h3></div></div>';
+    return '<div class="modulo"><span class="n">' + String(i + 1).padStart(2, "0") + '</span><div><h3>' + t[0] + '</h3><p>' + t[1] + '</p></div></div>';
   }).join("");
-  document.getElementById("nota-temas").textContent = online
+  document.getElementById("nota-temas").textContent = c.caminho === "cursos"
     ? "O programa completo é enviado pelo WhatsApp."
     : "Datas, local e detalhes são enviados pelo WhatsApp.";
 
-  var link = zapCurso(c);
+  if (!c.temas.length) document.getElementById("temas").hidden = true;
+  var link = acao.link;
   document.getElementById("ficha").innerHTML = '<div class="ficha-foto">' + fotoCurso(c) + '</div>' +
-    '<div class="dentro"><dl>' + c.ficha.map(function(f){ return "<div><dt>" + f[0] + "</dt><dd>" + f[1] + "</dd></div>"; }).join("") + '</dl>' +
+    '<div class="dentro"><p class="ficha-preco"><small>Investimento</small>' + valor + '</p><dl>' + c.ficha.map(function(f){ return "<div><dt>" + f[0] + "</dt><dd>" + f[1] + "</dd></div>"; }).join("") + '</dl>' +
     '<a class="btn btn-cheio" href="' + link + '" target="_blank" rel="noopener">' + I.zap + cta + '</a>' +
     '</div>';
 
@@ -111,10 +115,10 @@
   document.getElementById("zap-barra").textContent = cta;
   document.getElementById("zap-flutua").innerHTML = I.zap;
   document.getElementById("barra-titulo").textContent = c.titulo;
-  document.getElementById("barra-mod").textContent = mod + " · " + c.preco;
+  document.getElementById("barra-mod").textContent = valor;
 
   var outros = CURSOS.filter(function(x){ return x.id !== c.id; })
-    .sort(function(a, b){ return (b.modalidade === c.modalidade) - (a.modalidade === c.modalidade); })
+    .sort(function(a, b){ return (b.caminho === c.caminho) - (a.caminho === c.caminho); })
     .slice(0, 3);
   document.getElementById("outros").innerHTML = outros.map(cardCurso).join("");
   observarSurgir();
