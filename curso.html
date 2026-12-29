@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Curso · Mulheres em Ação</title>
-<meta name="theme-color" content="#7a1d3e">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="simbolo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,15 +16,15 @@
 
 <header class="topo">
   <div class="wrap">
-    <a class="marca" href="index.html"><img src="simbolo.jpg" alt=""><span><b>Mulheres em Ação</b><small>Permita-se ser curada</small></span></a>
+    <a class="marca" href="index.html"><img src="simbolo-marca.png" alt="" width="46" height="38"><b>Mulheres em Ação</b></a>
     <nav class="menu" aria-label="Menu principal">
       <a href="index.html#cursos">Cursos</a>
       <a href="index.html#tratamento">Tratamento</a>
-      <a href="index.html#equipe">Quem somos</a>
       <a href="index.html#momentos">Momentos</a>
+      <a href="index.html#equipe">Quem somos</a>
     </nav>
     <div class="topo-acoes">
-      <a class="btn btn-cheio btn-pequeno btn-zap-topo" id="zap-topo" href="#">Quero saber mais</a>
+      <a class="btn btn-cheio btn-pequeno btn-zap-topo" id="zap-topo" href="#">WhatsApp</a>
       <button class="abre-menu" aria-label="Abrir menu" aria-expanded="false"><span></span></button>
     </div>
   </div>
@@ -34,7 +34,7 @@
   <section class="curso-topo">
     <div class="wrap">
       <div>
-        <a class="voltar" href="index.html#caminhos"></a>
+        <a class="voltar" href="index.html#cursos"></a>
         <div class="etiquetas" id="etiquetas"></div>
         <h1 id="titulo"></h1>
         <p class="lead" id="resumo"></p>
@@ -48,13 +48,6 @@
             <div class="modulos" id="temas"></div>
             <p style="color:var(--suave);font-size:.9rem;margin-top:16px" id="nota-temas"></p>
           </div>
-          <div class="bloco">
-            <h2>Quem realiza</h2>
-            <div class="quem-conduz">
-              <div class="foto marca-foto"><img src="simbolo-marca.png" alt=""></div>
-              <div><b>Mulheres em Ação</b><p>Um projeto feito por uma equipe de mulheres. No WhatsApp a gente conta quem vai receber você.</p></div>
-            </div>
-          </div>
         </div>
       </div>
       <aside class="ficha" id="ficha"></aside>
@@ -63,26 +56,17 @@
 
   <section class="outros">
     <div class="wrap">
-      <div class="cabeca"><div><span class="sobretitulo">Veja também</span><h2>Outros <em>caminhos.</em></h2></div>
-        <a class="seta" href="index.html#caminhos">Ver todos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      <div class="cabeca"><h2>Veja também</h2>
+        <a class="seta" href="index.html#cursos">Ver todos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
       <div class="cards" id="outros"></div>
     </div>
   </section>
 
-  <section class="chamada" style="padding-top:110px">
-    <div class="wrap">
-      <div class="caixa">
-        <h2>Ficou alguma <em>dúvida?</em></h2>
-        <p>Chame no WhatsApp. A conversa já abre com o que você escolheu.</p>
-        <div class="acoes"><a class="btn btn-claro" id="zap-final" href="#">Falar no WhatsApp</a></div>
-      </div>
-    </div>
-  </section>
 </main>
 
 <footer class="rodape-site">
   <div class="wrap">
-    <div class="fim" style="padding-top:0"><span>© Mulheres em Ação · Organização sem fins lucrativos</span><a href="index.html">Voltar ao início</a></div>
+    <b>Mulheres em Ação</b><a href="index.html">Voltar ao início</a><small>Organização sem fins lucrativos · Algumas imagens são ilustrativas.</small>
   </div>
 </footer>
 
@@ -98,7 +82,7 @@
   var cta = c.breve ? "Entrar na lista" : "Quero saber mais";
 
   document.title = c.titulo + " · Mulheres em Ação";
-  document.querySelector(".voltar").innerHTML = I.volta + "Ver todos os caminhos";
+  document.querySelector(".voltar").innerHTML = I.volta + "Voltar";
   document.getElementById("etiquetas").innerHTML =
     '<span class="badge ' + c.modalidade + '"><i></i>' + mod + '</span>' +
     '<span class="badge" style="color:var(--dourado)">' + c.area + ' · ' + c.tipo + '</span>' +
@@ -115,12 +99,12 @@
     : "Datas, local e detalhes são enviados pelo WhatsApp.";
 
   var link = zapCurso(c);
-  document.getElementById("ficha").innerHTML = capa(c) +
+  document.getElementById("ficha").innerHTML = '<div class="ficha-foto">' + fotoCurso(c) + '</div>' +
     '<div class="dentro"><dl>' + c.ficha.map(function(f){ return "<div><dt>" + f[0] + "</dt><dd>" + f[1] + "</dd></div>"; }).join("") + '</dl>' +
     '<a class="btn btn-cheio" href="' + link + '" target="_blank" rel="noopener">' + I.zap + cta + '</a>' +
     '</div>';
 
-  ["zap-topo", "zap-final", "zap-barra", "zap-flutua"].forEach(function(k){
+  ["zap-topo", "zap-barra", "zap-flutua"].forEach(function(k){
     var a = document.getElementById(k); a.href = link; a.target = "_blank"; a.rel = "noopener";
   });
   document.getElementById("zap-topo").textContent = cta;

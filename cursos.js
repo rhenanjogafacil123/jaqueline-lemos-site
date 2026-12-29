@@ -12,14 +12,12 @@ window.INSTA_JAQUE = "https://www.instagram.com/psicanalista_jaquelinelemos/";
 window.CURSOS = [
   {
     id: "psicanalise-clinica",
+    foto: "fotos/aula.jpg", fotoAlt: "Turma da aula de psicanálise ao redor da mesa", fotoPos: "50% 60%",
     caminho: "cursos",
     modalidade: "online",
     area: "Curso",
     tipo: "Psicanálise",
     titulo: "Psicanálise Clínica",
-    palavra: "Escuta",
-    tema: "t-vinho",
-    desenho: "circulos",
     chave: "PSI",
     resumo: "Estude o inconsciente e a escuta clínica, no seu ritmo.",
     meta: ["Aulas online", "No seu ritmo"],
@@ -40,14 +38,12 @@ window.CURSOS = [
   },
   {
     id: "neurociencia",
+    foto: "fotos/neurociencia.jpg", fotoAlt: "Mulher estudando e escrevendo num caderno", fotoPos: "50% 40%",
     caminho: "cursos",
     modalidade: "online",
     area: "Curso",
     tipo: "Neurociência",
     titulo: "Neurociência",
-    palavra: "Cérebro",
-    tema: "t-ameixa",
-    desenho: "ondas",
     chave: "NEURO",
     resumo: "Entenda como o cérebro funciona e como isso muda o seu dia a dia.",
     meta: ["Aulas online", "No seu ritmo"],
@@ -68,14 +64,12 @@ window.CURSOS = [
   },
   {
     id: "maes-atipicas",
+    foto: "fotos/maes.jpg", fotoAlt: "Mãe abraçada com o filho, que usa fones de ouvido", fotoPos: "50% 30%",
     caminho: "tratamento",
     modalidade: "presencial",
     area: "Tratamento",
     tipo: "Em grupo",
-    titulo: "Grupo para Mães Atípicas",
-    palavra: "Cuidar",
-    tema: "t-dourado",
-    desenho: "arcos",
+    titulo: "Mães atípicas",
     chave: "MAES",
     resumo: "Quatro encontros para ser ouvida e cuidar de quem cuida.",
     meta: ["4 encontros", "Em grupo"],
@@ -95,14 +89,12 @@ window.CURSOS = [
   },
   {
     id: "rodas-de-conversa",
+    foto: "fotos/roda.jpg", fotoAlt: "Duas mulheres conversam diante do painel do Mulheres em Ação", fotoPos: "50% 45%",
     caminho: "tratamento",
     modalidade: "presencial",
     area: "Acolhimento",
     tipo: "Em grupo",
     titulo: "Rodas de conversa",
-    palavra: "Roda",
-    tema: "t-rosa",
-    desenho: "roda",
     chave: "RODA",
     resumo: "Um círculo seguro para falar e ouvir outras mulheres.",
     meta: ["Em grupo", "Datas no WhatsApp"],
@@ -121,14 +113,12 @@ window.CURSOS = [
   },
   {
     id: "atendimento",
+    foto: "fotos/atendimento.jpg", fotoAlt: "Poltrona ao lado de um abajur aceso", fotoPos: "50% 70%",
     caminho: "tratamento",
     modalidade: "presencial",
     area: "Tratamento",
     tipo: "Individual",
     titulo: "Atendimento individual",
-    palavra: "Você",
-    tema: "t-creme",
-    desenho: "porta",
     chave: "ATENDIMENTO",
     resumo: "Sessões individuais de psicanálise, só para você.",
     meta: ["Individual", "Com hora marcada"],
@@ -147,14 +137,12 @@ window.CURSOS = [
   },
   {
     id: "palestras",
+    foto: "fotos/palestra.jpg", fotoAlt: "Mulheres sentadas em roda num encontro do projeto", fotoPos: "50% 50%",
     caminho: "palestras",
     modalidade: "presencial",
     area: "Para grupos",
     tipo: "Palestra",
     titulo: "Palestras e eventos",
-    palavra: "Juntas",
-    tema: "t-vinho",
-    desenho: "estrela",
     chave: "PALESTRA",
     resumo: "Leve uma conversa sobre saúde emocional ao seu grupo.",
     meta: ["Para grupos", "Sob convite"],
@@ -189,10 +177,6 @@ window.EQUIPE = [
 ];
 
 window.cardPessoa = function (p, i) {
-  if (!p.foto && p.nome === "Nome da profissional") {
-    return '<article class="pessoa funcao-equipe surge"><div class="pessoa-corpo"><h3>' + p.funcao + '</h3><p>' + p.texto + '</p></div></article>';
-  }
-  var temas = ["t-vinho", "t-rosa", "t-dourado", "t-ameixa"];
   var inicial = p.nome.trim().charAt(0).toUpperCase();
   var foto = p.foto
     ? '<img src="' + p.foto + '" alt="' + p.nome + '" loading="lazy">'
@@ -201,29 +185,20 @@ window.cardPessoa = function (p, i) {
     ? '<a class="insta" href="' + p.instagram + '" target="_blank" rel="noopener" aria-label="Instagram de ' + p.nome + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>'
     : '';
   return '<article class="pessoa surge">' +
-    '<div class="pessoa-foto ' + (p.foto ? '' : temas[i % temas.length]) + '">' + foto + '</div>' +
+    '<div class="pessoa-foto ' + '' + '">' + foto + '</div>' +
     '<div class="pessoa-corpo"><span class="funcao">' + p.funcao + '</span>' +
     '<h3>' + p.nome + '</h3><p>' + p.texto + '</p>' + insta + '</div></article>';
 };
 
 /* =========================================================
-   GALERIA — fotos de passeios, cursos presenciais e palestras.
-   foto: arquivo dentro da pasta "galeria" (ex.: "galeria/passeio-1.jpg").
-         Deixe "" para ocultar o item até ter uma foto.
-   tipo: "cursos", "rodas", "passeios" ou "palestras"
-   legenda: curta. Ex.: "Turma de Psicanálise, 2026"
-   TROCAR: os abaixo são exemplos sem foto.
+   GALERIA — só fotos de atividades do próprio projeto, aprovadas pela Jaqueline.
+   Ponha o arquivo na pasta "fotos" e acrescente uma linha.
    ========================================================= */
-window.GALERIA_TIPOS = { cursos: "Cursos", rodas: "Rodas e grupos", passeios: "Convivência", palestras: "Palestras" };
 window.GALERIA = [
-  { foto: "", tipo: "cursos", legenda: "Turma em sala de aula" },
-  { foto: "galeria/passeio-em-grupo.jpg", tipo: "passeios", legenda: "Passeio em grupo" },
-  { foto: "", tipo: "palestras", legenda: "Palestra sobre saúde emocional" },
-  { foto: "", tipo: "cursos", legenda: "Encerramento da turma" },
-  { foto: "", tipo: "passeios", legenda: "Dia de convivência" },
-  { foto: "", tipo: "rodas", legenda: "Roda de conversa" },
-  { foto: "", tipo: "cursos", legenda: "Alunas em atividade" },
-  { foto: "", tipo: "passeios", legenda: "Foto da turma no passeio" }
+  { foto: "fotos/acao-social.jpg", legenda: "Juntas" },
+  { foto: "fotos/encontro.jpg", legenda: "Encontro do projeto" },
+  { foto: "fotos/piquenique.jpg", legenda: "Piquenique no Parque Lage" },
+  { foto: "fotos/roda.jpg", legenda: "Roda de conversa" }
 ];
 /* ---------- ajudantes ---------- */
 window.zap = function (texto) {
@@ -246,53 +221,12 @@ window.ICONES = {
   zap: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.28z"/></svg>'
 };
 
-/* desenhos de linha fina para as capas */
-window.desenho = function (tipo) {
-  var a = 'class="fundo-desenho" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"';
-  var o = 'stroke-opacity=".45"';
-  switch (tipo) {
-    case "circulos":
-      return '<svg ' + a + '><g ' + o + '><circle cx="100" cy="100" r="20"/><circle cx="100" cy="100" r="40"/><circle cx="100" cy="100" r="60"/><circle cx="100" cy="100" r="80"/><circle cx="100" cy="100" r="98"/></g></svg>';
-    case "ondas":
-      var s = "";
-      for (var i = 0; i < 9; i++) { var y = 30 + i * 18; s += '<path d="M0 ' + y + ' C 40 ' + (y - 22) + ', 70 ' + (y + 22) + ', 100 ' + y + ' S 160 ' + (y - 22) + ', 200 ' + y + '"/>'; }
-      return '<svg ' + a + '><g ' + o + '>' + s + '</g></svg>';
-    case "arcos":
-      return '<svg ' + a + '><g ' + o + '><path d="M20 200V110a80 80 0 0 1 160 0v90"/><path d="M45 200v-85a55 55 0 0 1 110 0v85"/><path d="M70 200v-80a30 30 0 0 1 60 0v80"/></g></svg>';
-    case "roda":
-      var d = "";
-      for (var k = 0; k < 12; k++) { var ang = k * Math.PI / 6; d += '<circle cx="' + (100 + 70 * Math.cos(ang)).toFixed(1) + '" cy="' + (100 + 70 * Math.sin(ang)).toFixed(1) + '" r="12"/>'; }
-      return '<svg ' + a + '><g ' + o + '><circle cx="100" cy="100" r="44"/>' + d + '</g></svg>';
-    case "porta":
-      return '<svg ' + a + '><g ' + o + '><rect x="50" y="20" width="100" height="170" rx="50"/><rect x="66" y="40" width="68" height="150" rx="34"/><circle cx="120" cy="120" r="4"/></g></svg>';
-    default:
-      var r = "";
-      for (var j = 0; j < 12; j++) { var an = j * Math.PI / 12; r += '<line x1="' + (100 - 95 * Math.cos(an)).toFixed(1) + '" y1="' + (100 - 95 * Math.sin(an)).toFixed(1) + '" x2="' + (100 + 95 * Math.cos(an)).toFixed(1) + '" y2="' + (100 + 95 * Math.sin(an)).toFixed(1) + '"/>'; }
-      return '<svg ' + a + '><g ' + o + '>' + r + '<circle cx="100" cy="100" r="30"/></g></svg>';
-  }
+window.fotoCurso = function (c) {
+  return '<img src="' + c.foto + '" alt="' + c.fotoAlt + '" style="object-position:' + c.fotoPos + '" loading="lazy">';
 };
-
-window.capa = function (c) {
-  var mod = c.modalidade === "online" ? "Online" : "Presencial";
-  return '<div class="capa ' + c.tema + '">' + window.desenho(c.desenho) +
-    '<span class="badge ' + c.modalidade + '"><i></i>' + mod + '</span>' +
-    (c.breve ? '<span class="badge breve">Em breve</span>' : '') +
-    '<span class="palavra">' + c.palavra + '</span></div>';
-};
-
 window.cardCurso = function (c) {
-  var I = window.ICONES;
-  var icoMod = c.modalidade === "online" ? I.tela : I.lugar;
-  return '<article class="card surge" data-caminho="' + c.caminho + '">' +
-    '<a href="curso.html?c=' + c.id + '" aria-label="Ver ' + c.titulo + '">' + window.capa(c) + '</a>' +
-    '<div class="corpo">' +
-      '<p class="area">' + c.area + ' · ' + c.tipo + '</p>' +
-      '<h3><a href="curso.html?c=' + c.id + '">' + c.titulo + '</a></h3>' +
-      '<p class="desc">' + c.resumo + '</p>' +
-      '<div class="meta"><span>' + icoMod + c.meta[0] + '</span><span>' + (c.modalidade === "online" ? I.relogio : I.pessoas) + c.meta[1] + '</span></div>' +
-      '<div class="rodape"><div class="preco">Investimento<b>' + c.preco + '</b></div>' +
-      '<a class="btn btn-cheio btn-pequeno" href="curso.html?c=' + c.id + '">Ver detalhes ' + I.seta + '</a></div>' +
-    '</div></article>';
+  return '<a class="card surge" href="curso.html?c=' + c.id + '"><span class="card-foto">' + window.fotoCurso(c) + '</span>' +
+    '<span class="card-nome"><b>' + c.titulo + '</b>' + window.ICONES.seta + '</span></a>';
 };
 
 /* ---------- comportamentos comuns ---------- */

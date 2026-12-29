@@ -17,11 +17,13 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Símbolo do Mulheres em Ação: três mulheres abraçadas">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#7a1d3e">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="simbolo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="fotos/abertura.jpg" media="(min-width:861px)">
+<link rel="preload" as="image" href="fotos/abertura-cel.jpg" media="(max-width:860px)">
 <link rel="stylesheet" href="estilo.css">
 <script src="cursos.js"></script>
 </head>
@@ -29,15 +31,15 @@
 
 <header class="topo">
   <div class="wrap">
-    <a class="marca" href="#inicio"><img src="simbolo.jpg" alt=""><span><b>Mulheres em Ação</b><small>Permita-se ser curada</small></span></a>
+    <a class="marca" href="#inicio"><img src="simbolo-marca.png" alt="" width="46" height="38"><b>Mulheres em Ação</b></a>
     <nav class="menu" aria-label="Menu principal">
-      <a href="#caminhos" data-filtro-link="cursos">Cursos</a>
-      <a href="#caminhos" data-filtro-link="tratamento">Tratamento</a>
-      <a href="#equipe">Quem somos</a>
+      <a href="#cursos">Cursos</a>
+      <a href="#tratamento">Tratamento</a>
       <a href="#momentos">Momentos</a>
+      <a href="#equipe">Quem somos</a>
     </nav>
     <div class="topo-acoes">
-      <a class="btn btn-cheio btn-pequeno btn-zap-topo" data-zap="Olá! Vim pelo site do Mulheres em Ação.">Fale com a gente</a>
+      <a class="btn btn-cheio btn-pequeno btn-zap-topo" id="zap-topo" href="#" data-zap="Olá! Vim pelo site do Mulheres em Ação.">WhatsApp</a>
       <button class="abre-menu" aria-label="Abrir menu" aria-expanded="false"><span></span></button>
     </div>
   </div>
@@ -45,188 +47,41 @@
 
 <main id="inicio">
 
-  <!-- ============ ABERTURA ============ -->
   <section class="abertura">
-    <div class="wrap">
-      <div class="intro">
-        <span class="selo">
-          <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 11C4-5 28-5 16 11C28-5 40 17 21 15C40 17 28 36 19 20C28 36 4 36 13 20C4 36-8 17 11 15C-8 17 4-5 16 11"/><circle cx="16" cy="15" r="6" fill="#e0b06a"/></svg>
-          Cursos, tratamento e acolhimento
-        </span>
-        <h1>Permita-se <em>ser curada.<svg viewBox="0 0 380 24" aria-hidden="true"><path pathLength="1" d="M5 20Q174 -8 375 13Q195 5 106 19"/></svg></em></h1>
-        <p class="lead">O <strong>Mulheres em Ação</strong> é um projeto de mulheres para mulheres. Aqui você pode estudar, fazer o seu tratamento ou ser acolhida em grupo.</p>
-        <div class="acoes">
-          <a class="btn btn-claro" href="#caminhos" data-filtro-link="cursos">Quero estudar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
-          <a class="btn btn-linha" href="#caminhos" data-filtro-link="tratamento">Quero me cuidar</a>
-        </div>
+    <div class="texto">
+      <h1>Permita-se <em>ser curada.</em></h1>
+      <p>Um projeto de mulheres para mulheres.</p>
+      <div class="acoes">
+        <a class="btn btn-cheio" href="#cursos">Quero estudar</a>
+        <a class="btn btn-contorno" href="#tratamento">Quero me cuidar</a>
       </div>
-      <svg class="vitrine" role="img" aria-label="Símbolo do Mulheres em Ação: três mulheres abraçadas" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 560">
-  <defs>
-    <linearGradient id="coral" x2=".9" y2=".8">
-      <stop stop-color="#fbeeea"/><stop offset=".55" stop-color="#f3d8d9"/><stop offset="1" stop-color="#dda5b0"/>
-    </linearGradient>
-    <path id="fundo" d="M79 269C104 135 239 89 374 66C491 46 570 146 553 288C538 416 432 529 295 527C155 525 52 412 79 269Z"/>
-    <path id="luz" d="M0-22Q2-2 16 0Q2 2 0 22Q-2 2-16 0Q-2-2 0-22Z"/>
-    <g id="flor">
-      <path id="petala" fill="currentColor" d="M0 0C-35-53 6-75 12-45Q16-25 0 0"/>
-      <use href="#petala" transform="rotate(45)"/><use href="#petala" transform="rotate(90)"/>
-      <use href="#petala" transform="rotate(135)"/><use href="#petala" transform="rotate(180)"/>
-      <use href="#petala" transform="rotate(225)"/><use href="#petala" transform="rotate(270)"/>
-      <use href="#petala" transform="rotate(315)"/>
-      <circle r="14" fill="#e0b06a"/>
-    </g>
-    <g id="ramo">
-      <path d="M0 0Q-84-80-86-178" stroke="currentColor" stroke-width="4" fill="none"/>
-      <path fill="currentColor" d="M-85-145C-109-157-122-197-111-211Q-79-203-85-145M-81-122Q-76-190-45-180Q-26-163-81-122M-72-90Q-146-117-142-150Q-115-158-72-90M-55-63Q-62-130-23-135Q-4-111-55-63M-36-40Q-103-50-118-88Q-98-109-36-40M-8-11Q-37-77-2-97Q23-92-8-11M-4-4Q-92-7-88-36Q-67-57-4-4"/>
-    </g>
-  </defs>
-  <g class="balance">
-    <use href="#ramo" color="#c98593" transform="translate(470 455) scale(-.94 1.15) rotate(4)"/>
-  </g>
-  <use href="#fundo" fill="url(#coral)"/>
-  <use href="#fundo" fill="none" stroke="#e3aab5" stroke-width="1.5" transform="rotate(13 312 300) scale(1.038)" />
-  <image href="simbolo-marca.png" x="128" y="132" width="372" height="310"/>
-  <g class="balance">
-    <use href="#ramo" color="#4d122b" transform="translate(195 481) rotate(-6) scale(1.04 .93)"/>
-  </g>
-  <g transform="translate(165 461) rotate(-12)">
-    <use href="#flor" color="#b8476a" class="gira"/>
-  </g>
-  <g transform="translate(107 483) scale(.48)">
-    <use href="#flor" color="#e0b06a" class="gira"/>
-  </g>
-  <g transform="translate(505 412) rotate(23) scale(.82)">
-    <use href="#flor" color="#fff7ec" class="gira"/>
-  </g>
-  <path class="risco" transform="translate(172 14) scale(.6)" pathLength="1" d="M426 196C417 178 388 127 418 125C435 124 446 149 448 161C450 135 469 102 488 117C516 141 441 201 425 205" stroke="#b8476a" stroke-width="7" stroke-linecap="round" fill="none"/>
-  <path class="pulso" d="M148 132L122 101M174 116L164 70M126 157L90 142" stroke="#e0b06a" stroke-width="8" stroke-linecap="round"/>
-  <g transform="translate(529 72)"><use href="#luz" fill="#e0b06a" class="pulso"/></g>
-  <use href="#luz" transform="translate(561 102) scale(.55)" fill="#f3d8d9"/>
-  <use href="#luz" transform="translate(52 233) scale(.7)" fill="#f3d8d9"/>
-  <g transform="translate(456 498)"><use href="#luz" fill="#e0b06a" class="pulso"/></g>
-</svg>
     </div>
-    <svg class="onda" preserveAspectRatio="none" viewBox="0 0 1440 134" aria-hidden="true"><path fill="#faf4f2" d="M0 63C280 172 548 1 832 77S1220 126 1440 21V134H0Z"/></svg>
+    <picture class="foto-abertura">
+      <source media="(max-width:860px)" srcset="fotos/abertura-cel.jpg">
+      <img src="fotos/abertura.jpg" width="1300" height="1300" alt="Quatro mulheres sorrindo, com a camisa do Mulheres em Ação">
+    </picture>
   </section>
 
-  <!-- ============ DUAS PORTAS ============ -->
-  <section class="portas">
+  <!-- fotos e textos dos cards: lista CURSOS no cursos.js -->
+  <section id="cursos">
     <div class="wrap">
-      <div class="grade">
-        <a class="porta online surge" href="#caminhos" data-filtro-link="cursos">
-          <div>
-            <span class="rotulo">Quero estudar</span>
-            <h3>Cursos</h3>
-            <p>Para aprender, online e no seu ritmo.</p>
-            <ul class="itens"><li>Psicanálise Clínica</li><li>Neurociência</li></ul>
-          </div>
-          <span class="seta">Ver os cursos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-          <svg class="arte" viewBox="0 0 210 200" aria-hidden="true"><g transform="rotate(-9 110 100)">
-  <rect x="31" y="48" width="149" height="103" rx="11" fill="#4d122b"/>
-  <rect x="39" y="56" width="133" height="87" rx="5" fill="#fff6fa"/>
-  <circle cx="105" cy="100" r="26" fill="#a02a50"/><path d="M99 87L118 100L99 113Z" fill="#fff"/>
-  <path d="M13 150H198Q198 164 183 164H28Q13 164 13 150" fill="#b8476a"/><path d="M82 150H125Q125 156 118 156H89Q82 156 82 150" fill="#4d122b"/>
-</g><path fill="#e0b06a" d="M163 4Q165 25 182 26Q165 27 163 48Q161 27 145 26Q161 25 163 4"/><path fill="#fff" d="M15 95Q17 109 27 110Q17 111 15 125Q13 111 3 110Q13 109 15 95"/></svg>
-        </a>
-        <a class="porta presencial surge" href="#caminhos" data-filtro-link="tratamento">
-          <div>
-            <span class="rotulo">Quero me cuidar</span>
-            <h3>Tratamento</h3>
-            <p>Para ser ouvida, presencial, sozinha ou em grupo.</p>
-            <ul class="itens"><li>Atendimento individual</li><li>Mães atípicas</li><li>Rodas de conversa</li></ul>
-          </div>
-          <span class="seta">Ver o tratamento <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-          <svg class="arte" viewBox="0 0 210 200" aria-hidden="true"><g transform="rotate(8 142 120)">
-  <path d="M103 82H165Q192 82 192 110V124Q192 141 175 146L180 168L151 149H103Q82 149 82 127V104Q82 82 103 82" fill="#c98593"/>
-  <g fill="#fff7e8"><circle cx="126" cy="116" r="5"/><circle cx="143" cy="116" r="5"/><circle cx="160" cy="116" r="5"/></g>
-</g>
-<g transform="rotate(-9 85 83)">
-  <path d="M58 40H116Q149 40 149 82T116 124H77L40 146L48 122Q20 113 20 82Q20 40 58 40" fill="#f3d8d9"/>
-  <path d="M85 106C25 71 72 46 85 72C98 46 145 71 85 106" fill="#a02a50"/>
-</g><path fill="#e0b06a" d="M163 4Q165 25 182 26Q165 27 163 48Q161 27 145 26Q161 25 163 4"/><path fill="#fff" d="M15 95Q17 109 27 110Q17 111 15 125Q13 111 3 110Q13 109 15 95"/></svg>
-        </a>
-      </div>
+      <div class="cabeca surge"><h2>Cursos</h2><span>Para aprender · online</span></div>
+      <div class="cards dois" data-lista="cursos"></div>
     </div>
   </section>
 
-  <!-- ============ CATÁLOGO ============ -->
-  <section id="caminhos" class="catalogo">
+  <section id="tratamento" class="creme">
     <div class="wrap">
-      <div class="cabeca">
-        <div class="surge">
-          <span class="sobretitulo">Cursos e tratamento</span>
-          <h2>Escolha o seu <em>caminho.</em></h2>
-          <p class="lead">Estudar, se cuidar ou levar o projeto até o seu grupo.</p>
-        </div>
-        <div class="filtros surge" role="tablist" aria-label="Filtrar por caminho">
-          <button class="filtro ativo" data-filtro="todos" role="tab" aria-selected="true">Todos <small></small></button>
-          <button class="filtro" data-filtro="cursos" role="tab" aria-selected="false">Cursos <small></small></button>
-          <button class="filtro" data-filtro="tratamento" role="tab" aria-selected="false">Tratamento <small></small></button>
-          <button class="filtro" data-filtro="palestras" role="tab" aria-selected="false">Palestras <small></small></button>
-        </div>
-      </div>
-      <div class="cards" id="lista-cursos"></div>
+      <div class="cabeca surge"><h2>Tratamento</h2><span>Para se cuidar · presencial</span></div>
+      <div class="cards" data-lista="tratamento"></div>
     </div>
   </section>
 
-  <!-- ============ COMO FUNCIONA ============ -->
-  <section class="como" style="background:#fff;padding-top:20px">
+  <!-- para trocar as fotos: pasta "fotos" e lista GALERIA no cursos.js -->
+  <section id="momentos">
     <div class="wrap">
-      <div class="cabeca surge"><div><span class="sobretitulo">Como funciona</span><h2>Três passos e <em>você começa.</em></h2></div></div>
-      <div class="passos">
-        <div class="passo surge"><div class="n">01</div><h3>Escolha</h3><p>Curso para aprender ou tratamento para se cuidar.</p></div>
-        <div class="passo surge"><div class="n">02</div><h3>Converse</h3><p>Chame no WhatsApp. A mensagem já vai com o que você escolheu.</p></div>
-        <div class="passo surge"><div class="n">03</div><h3>Comece</h3><p>A equipe passa valores e datas.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ EQUIPE ============ -->
-  <!-- Para trocar nomes, fotos e textos: edite a lista EQUIPE no arquivo cursos.js -->
-  <section id="equipe" class="equipe">
-    <div class="wrap">
-      <div class="cabeca surge">
-        <div>
-          <span class="sobretitulo">Quem somos</span>
-          <h2>Mulheres que <em>cuidam com você.</em></h2>
-          <p class="lead">O projeto é feito por uma equipe, nos cursos, no tratamento e nas ações.</p>
-        </div>
-        <a class="seta surge" href="#" data-zap="Olá! Sou profissional e quero fazer parte da equipe do Mulheres em Ação.">Quero fazer parte <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
-      <div class="pessoas" id="lista-equipe"></div>
-    </div>
-  </section>
-
-  <!-- ============ PRESIDENTE ============ -->
-  <section id="presidente" class="presidente">
-    <div class="wrap">
-      <article class="quadro surge">
-        <div class="foto"><img src="jaqueline-consultorio.jpg" loading="lazy" alt="Jaqueline Lemos sorri ao lado de dois desenhos de perfis humanos"></div>
-        <div>
-          <span class="sobretitulo">Presidente do projeto</span>
-          <h2>Jaqueline Lemos</h2>
-          <!-- TROCAR: trajetória real, formação e ano de início -->
-          <p>Psicanalista e presidente do Mulheres em Ação. Conduz o projeto ao lado de uma equipe de mulheres.</p>
-          <a class="seta" href="https://www.instagram.com/psicanalista_jaquelinelemos/" target="_blank" rel="noopener">Instagram da Jaqueline <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <!-- ============ GALERIA ============ -->
-  <!-- Para trocar as fotos: ponha na pasta "galeria" e edite a lista GALERIA no cursos.js -->
-  <section id="momentos" class="galeria">
-    <div class="wrap">
-      <div class="cabeca">
-        <div class="surge">
-          <span class="sobretitulo">Momentos</span>
-          <h2>Momentos <em>do projeto.</em></h2>
-          <p class="lead">Passeios, turmas e palestras.</p>
-        </div>
-        <div class="filtros surge" id="filtros-galeria" role="tablist" aria-label="Filtrar fotos"></div>
-      </div>
+      <div class="cabeca surge"><h2>Momentos</h2><a class="seta" href="https://www.instagram.com/mulheres_emacaooficial/" target="_blank" rel="noopener">Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
       <div class="mosaico" id="mosaico"></div>
-      <p style="margin-top:28px"><a class="seta" href="https://www.instagram.com/mulheres_emacaooficial/" target="_blank" rel="noopener">Mais fotos no Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
     </div>
   </section>
 
@@ -238,35 +93,37 @@
     <p></p>
   </dialog>
 
-  <!-- ============ DÚVIDAS ============ -->
-  <section id="duvidas" class="duvidas">
+  <section id="palestras" class="faixa">
     <div class="wrap">
-      <div class="surge">
-        <span class="sobretitulo">Dúvidas</span>
-        <h2>Perguntas <em>frequentes.</em></h2>
-        <p class="lead" style="margin-bottom:26px">Outra dúvida? Pergunte pra gente.</p>
-        <a class="btn btn-contorno" href="#" data-zap="Olá! Tenho uma dúvida sobre o Mulheres em Ação.">Perguntar no WhatsApp</a>
-      </div>
-      <div class="acordeao surge">
-        <details open><summary>Qual a diferença entre curso e tratamento?</summary><p>No curso você estuda um tema. No tratamento você é ouvida, em atendimento individual ou em grupo. Um não substitui o outro.</p></details>
-        <details><summary>É online ou presencial?</summary><p>Os cursos são online. O atendimento, os grupos, as rodas e as palestras são presenciais.</p></details>
-        <details><summary>Quanto custa?</summary><p>Os valores são passados pelo WhatsApp.</p></details>
-        <details><summary>Tem certificado?</summary><p>Pergunte no WhatsApp o que cada curso oferece.</p></details>
-        <details><summary>Onde são os encontros?</summary><p>Local e datas são enviados pelo WhatsApp.</p></details>
-      </div>
+      <a class="convite surge" href="curso.html?c=palestras">
+        <img src="fotos/palestra.jpg" loading="lazy" alt="Mulheres sentadas em roda num encontro do projeto">
+        <span class="lado"><b>Leve o projeto ao seu grupo</b><span class="seta">Palestras e eventos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+      </a>
     </div>
   </section>
 
-  <!-- ============ CHAMADA FINAL ============ -->
-  <section class="chamada">
+  <!-- cada pessoa da lista EQUIPE (cursos.js) com nome e foto vira um card aqui -->
+  <section id="equipe" class="creme">
     <div class="wrap">
-      <div class="caixa surge">
-        <h2>Não sabe por onde <em>começar?</em></h2>
-        <p>Conte o que você procura. A gente ajuda você a escolher.</p>
-        <div class="acoes">
-          <a class="btn btn-claro" href="#" data-zap="Olá! Não sei se procuro um curso ou um tratamento. Pode me ajudar?">Me ajuda a escolher</a>
-          <a class="btn btn-linha" href="https://www.instagram.com/mulheres_emacaooficial/" target="_blank" rel="noopener">Seguir no Instagram</a>
-        </div>
+      <div class="cabeca surge"><h2>Quem somos</h2><a class="seta" href="#" data-zap="Olá! Sou profissional e quero fazer parte da equipe do Mulheres em Ação.">Quero fazer parte <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      <div class="gente">
+        <article class="presidente surge">
+          <img src="jaqueline-consultorio.jpg" loading="lazy" alt="Jaqueline Lemos sorrindo">
+          <div><small>Presidente do projeto</small><h3>Jaqueline Lemos</h3><p>Psicanalista. Conduz o projeto ao lado da equipe.</p></div>
+        </article>
+        <ul class="funcoes surge" id="funcoes" aria-label="Quem faz o projeto"></ul>
+      </div>
+      <div class="pessoas" id="lista-equipe"></div>
+    </div>
+  </section>
+
+  <section id="duvidas" class="duvidas">
+    <div class="wrap">
+      <h2 class="surge">Dúvidas</h2>
+      <div class="acordeao surge">
+        <details><summary>Curso ou tratamento?</summary><p>No curso você estuda. No tratamento você é ouvida. Um não substitui o outro.</p></details>
+        <details><summary>É online ou presencial?</summary><p>Os cursos são online. O tratamento e as palestras são presenciais.</p></details>
+        <details><summary>Quanto custa e onde é?</summary><p>Valores, datas e local vão pelo WhatsApp.</p></details>
       </div>
     </div>
   </section>
@@ -275,16 +132,10 @@
 
 <footer class="rodape-site">
   <div class="wrap">
-    <div class="grade">
-      <div>
-        <a class="marca" href="#inicio"><img src="simbolo.jpg" alt=""><span><b>Mulheres em Ação</b><small>Permita-se ser curada</small></span></a>
-        <p class="sobre">Um projeto de mulheres para mulheres.</p>
-      </div>
-      <div><h4>Cursos</h4><ul><li><a href="curso.html?c=psicanalise-clinica">Psicanálise Clínica</a></li><li><a href="curso.html?c=neurociencia">Neurociência</a></li></ul></div>
-      <div><h4>Tratamento e mais</h4><ul><li><a href="curso.html?c=maes-atipicas">Mães Atípicas</a></li><li><a href="curso.html?c=rodas-de-conversa">Rodas de conversa</a></li><li><a href="curso.html?c=atendimento">Atendimento</a></li><li><a href="curso.html?c=palestras">Palestras</a></li></ul></div>
-      <div><h4>Contato</h4><ul><li><a href="#" data-zap="Olá! Vim pelo site do Mulheres em Ação.">(21) 98122-1802</a></li><li><a href="https://www.instagram.com/mulheres_emacaooficial/" target="_blank" rel="noopener">@mulheres_emacaooficial</a></li></ul></div>
-    </div>
-    <div class="fim"><span>© Mulheres em Ação · Organização sem fins lucrativos</span><span>Presidente: Jaqueline Lemos</span></div>
+    <b>Mulheres em Ação</b>
+    <a href="#" data-zap="Olá! Vim pelo site do Mulheres em Ação.">(21) 98122-1802</a>
+    <a href="https://www.instagram.com/mulheres_emacaooficial/" target="_blank" rel="noopener">@mulheres_emacaooficial</a>
+    <small>Organização sem fins lucrativos · Algumas imagens são ilustrativas.</small>
   </div>
 </footer>
 
@@ -292,80 +143,31 @@
 
 <script>
 (function(){
-  var lista = document.getElementById("lista-cursos");
-  lista.innerHTML = CURSOS.map(cardCurso).join("");
-  document.getElementById("lista-equipe").innerHTML = EQUIPE.map(cardPessoa).join("");
-  document.querySelector(".zap-flutua").innerHTML = ICONES.zap;
-
-  var botoes = document.querySelectorAll(".filtro[data-filtro]");
-  var conta = { todos: CURSOS.length, cursos: 0, tratamento: 0, palestras: 0 };
-  CURSOS.forEach(function(c){ conta[c.caminho]++; });
-  botoes.forEach(function(b){ b.querySelector("small").textContent = conta[b.dataset.filtro]; });
-
-  function filtrar(qual){
-    botoes.forEach(function(b){
-      var on = b.dataset.filtro === qual;
-      b.classList.toggle("ativo", on); b.setAttribute("aria-selected", on);
-    });
-    lista.querySelectorAll(".card").forEach(function(card){
-      card.classList.toggle("some", qual !== "todos" && card.dataset.caminho !== qual);
-    });
-  }
-  botoes.forEach(function(b){ b.addEventListener("click", function(){ filtrar(b.dataset.filtro); }); });
-  document.querySelectorAll("[data-filtro-link]").forEach(function(a){
-    a.addEventListener("click", function(){ filtrar(a.dataset.filtroLink); });
+  document.querySelectorAll("[data-lista]").forEach(function(el){
+    el.innerHTML = CURSOS.filter(function(c){ return c.caminho === el.dataset.lista; }).map(cardCurso).join("");
   });
-  /* links diretos: #cursos, #tratamento e #palestras já abrem filtrados (os antigos seguem valendo) */
-  var direto = { "#cursos": "cursos", "#online": "cursos", "#tratamento": "tratamento", "#presencial": "tratamento", "#presencial-cursos": "tratamento", "#palestras": "palestras" }[location.hash];
-  if (direto) {
-    filtrar(direto);
-    window.addEventListener("load", function(){ document.getElementById("caminhos").scrollIntoView({ behavior: "instant" }); });
-  }
+  var comNome = EQUIPE.filter(function(p){ return p.nome !== "Nome da profissional"; });
+  document.getElementById("lista-equipe").innerHTML = comNome.map(cardPessoa).join("");
+  document.getElementById("funcoes").innerHTML = EQUIPE.filter(function(p){ return comNome.indexOf(p) < 0; }).map(function(p){ return "<li>" + p.funcao + "</li>"; }).join("");
+  document.querySelector(".zap-flutua").innerHTML = ICONES.zap;
+  /* links antigos seguem valendo */
+  var novo = { "#online": "cursos", "#caminhos": "cursos", "#presencial": "tratamento", "#presencial-cursos": "tratamento", "#jaqueline": "equipe" }[location.hash];
+  if (novo) location.replace("#" + novo);
 
   /* ----- galeria ----- */
   var mosaico = document.getElementById("mosaico");
-  var formas = ["alta", "", "", "larga", "", "alta", "", ""];
   var fotos = GALERIA.filter(function(g){ return g.foto; });
   mosaico.innerHTML = fotos.map(function(g, i){
-    var nome = GALERIA_TIPOS[g.tipo];
-    var forma = fotos.length < 3 ? "" : formas[i % formas.length];
-    return '<button class="foto-item surge ' + forma + '" data-tipo="' + g.tipo + '" data-i="' + i + '" aria-label="Ampliar: ' + g.legenda + '">' +
-      '<img src="' + g.foto + '" alt="' + g.legenda + '" loading="lazy"><span class="leg"><small>' + nome + '</small>' + g.legenda + '</span></button>';
+    return '<button class="foto-item surge" data-i="' + i + '" aria-label="Ampliar: ' + g.legenda + '">' +
+      '<img src="' + g.foto + '" alt="' + g.legenda + '" loading="lazy"><span class="leg">' + g.legenda + '</span></button>';
   }).join("");
-
-  var fg = document.getElementById("filtros-galeria");
-  var tiposG = ["todos"].concat(Object.keys(GALERIA_TIPOS).filter(function(t){
-    return fotos.some(function(g){ return g.tipo === t; });
-  }));
-  if (!fotos.length) {
-    mosaico.hidden = true;
-    var instagram = mosaico.nextElementSibling.querySelector("a");
-    instagram.className = "btn btn-cheio";
-    instagram.textContent = "Ver momentos no Instagram ↗";
-    mosaico.nextElementSibling.hidden = true;
-    fg.replaceWith(instagram);
-    document.querySelector("#momentos .lead").textContent = "Acompanhe os encontros, as palestras e as ações do projeto no Instagram.";
-  }
-  if (fotos.length && fotos.length < 3) mosaico.classList.add("poucas");
-  if (tiposG.length < 3) fg.style.display = "none";
-  fg.innerHTML = tiposG.map(function(t, i){
-    return '<button class="filtro' + (i === 0 ? ' ativo' : '') + '" data-g="' + t + '" role="tab" aria-selected="' + (i === 0) + '">' + (t === "todos" ? "Todas" : GALERIA_TIPOS[t]) + '</button>';
-  }).join("");
-  fg.querySelectorAll(".filtro").forEach(function(b){
-    b.addEventListener("click", function(){
-      fg.querySelectorAll(".filtro").forEach(function(x){ x.classList.toggle("ativo", x === b); x.setAttribute("aria-selected", x === b); });
-      mosaico.querySelectorAll(".foto-item").forEach(function(it){
-        it.classList.toggle("some", b.dataset.g !== "todos" && it.dataset.tipo !== b.dataset.g);
-      });
-    });
-  });
 
   var dlg = document.getElementById("ampliada"), atual = 0;
   function visiveis(){ return Array.prototype.filter.call(mosaico.querySelectorAll("button.foto-item"), function(x){ return !x.classList.contains("some"); }); }
   function mostrar(idx){
     var g = fotos[idx]; atual = idx;
     dlg.querySelector("img").src = g.foto; dlg.querySelector("img").alt = g.legenda;
-    dlg.querySelector("p").innerHTML = "<small>" + GALERIA_TIPOS[g.tipo] + "</small>" + g.legenda;
+    dlg.querySelector("p").innerHTML = g.legenda;
   }
   function passo(d){
     var v = visiveis().map(function(x){ return +x.dataset.i; });
