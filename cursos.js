@@ -1,5 +1,6 @@
 /* =========================================================
    CURSOS E ENCONTROS — edite aqui. O site inteiro lê esta lista.
+   caminho: "cursos", "tratamento" ou "palestras" (é o filtro da página inicial)
    modalidade: "online" ou "presencial"
    breve: true  → aparece como "Em breve" e o botão vira "Entrar na lista"
    Tudo marcado "Consulte" ainda falta confirmar com a Jaqueline.
@@ -11,9 +12,10 @@ window.INSTA_JAQUE = "https://www.instagram.com/psicanalista_jaquelinelemos/";
 window.CURSOS = [
   {
     id: "psicanalise-clinica",
+    caminho: "cursos",
     modalidade: "online",
-    area: "Psicanálise",
-    tipo: "Formação",
+    area: "Curso",
+    tipo: "Psicanálise",
     titulo: "Psicanálise Clínica",
     palavra: "Escuta",
     tema: "t-vinho",
@@ -38,9 +40,10 @@ window.CURSOS = [
   },
   {
     id: "neurociencia",
+    caminho: "cursos",
     modalidade: "online",
-    area: "Neurociência",
-    tipo: "Curso",
+    area: "Curso",
+    tipo: "Neurociência",
     titulo: "Neurociência",
     palavra: "Cérebro",
     tema: "t-ameixa",
@@ -65,9 +68,10 @@ window.CURSOS = [
   },
   {
     id: "maes-atipicas",
+    caminho: "tratamento",
     modalidade: "presencial",
-    area: "Acolhimento",
-    tipo: "Grupo",
+    area: "Tratamento",
+    tipo: "Em grupo",
     titulo: "Grupo para Mães Atípicas",
     palavra: "Cuidar",
     tema: "t-dourado",
@@ -91,9 +95,10 @@ window.CURSOS = [
   },
   {
     id: "rodas-de-conversa",
+    caminho: "tratamento",
     modalidade: "presencial",
     area: "Acolhimento",
-    tipo: "Encontro",
+    tipo: "Em grupo",
     titulo: "Rodas de conversa",
     palavra: "Roda",
     tema: "t-rosa",
@@ -116,15 +121,16 @@ window.CURSOS = [
   },
   {
     id: "atendimento",
+    caminho: "tratamento",
     modalidade: "presencial",
-    area: "Psicanálise",
-    tipo: "Atendimento",
+    area: "Tratamento",
+    tipo: "Individual",
     titulo: "Atendimento individual",
     palavra: "Você",
     tema: "t-creme",
     desenho: "porta",
     chave: "ATENDIMENTO",
-    resumo: "Sessões de psicanálise com a Jaqueline, só para você.",
+    resumo: "Sessões individuais de psicanálise, só para você.",
     meta: ["Individual", "Com hora marcada"],
     preco: "Consulte valores",
     paraQuem: [
@@ -141,6 +147,7 @@ window.CURSOS = [
   },
   {
     id: "palestras",
+    caminho: "palestras",
     modalidade: "presencial",
     area: "Para grupos",
     tipo: "Palestra",
@@ -203,18 +210,18 @@ window.cardPessoa = function (p, i) {
    GALERIA — fotos de passeios, cursos presenciais e palestras.
    foto: arquivo dentro da pasta "galeria" (ex.: "galeria/passeio-1.jpg").
          Deixe "" para ocultar o item até ter uma foto.
-   tipo: "passeios", "cursos" ou "palestras"
+   tipo: "cursos", "rodas", "passeios" ou "palestras"
    legenda: curta. Ex.: "Turma de Psicanálise, 2026"
    TROCAR: os abaixo são exemplos sem foto.
    ========================================================= */
-window.GALERIA_TIPOS = { passeios: "Passeios", cursos: "Cursos", palestras: "Palestras" };
+window.GALERIA_TIPOS = { cursos: "Cursos", rodas: "Rodas e grupos", passeios: "Convivência", palestras: "Palestras" };
 window.GALERIA = [
   { foto: "", tipo: "cursos", legenda: "Turma em sala de aula" },
   { foto: "galeria/passeio-em-grupo.jpg", tipo: "passeios", legenda: "Passeio em grupo" },
   { foto: "", tipo: "palestras", legenda: "Palestra sobre saúde emocional" },
   { foto: "", tipo: "cursos", legenda: "Encerramento da turma" },
   { foto: "", tipo: "passeios", legenda: "Dia de convivência" },
-  { foto: "", tipo: "palestras", legenda: "Roda de conversa com o público" },
+  { foto: "", tipo: "rodas", legenda: "Roda de conversa" },
   { foto: "", tipo: "cursos", legenda: "Alunas em atividade" },
   { foto: "", tipo: "passeios", legenda: "Foto da turma no passeio" }
 ];
@@ -276,7 +283,7 @@ window.capa = function (c) {
 window.cardCurso = function (c) {
   var I = window.ICONES;
   var icoMod = c.modalidade === "online" ? I.tela : I.lugar;
-  return '<article class="card surge" data-modalidade="' + c.modalidade + '">' +
+  return '<article class="card surge" data-caminho="' + c.caminho + '">' +
     '<a href="curso.html?c=' + c.id + '" aria-label="Ver ' + c.titulo + '">' + window.capa(c) + '</a>' +
     '<div class="corpo">' +
       '<p class="area">' + c.area + ' · ' + c.tipo + '</p>' +
