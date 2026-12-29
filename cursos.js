@@ -13,7 +13,7 @@ window.INSTA_JAQUE = "https://www.instagram.com/psicanalista_jaquelinelemos/";
 window.CURSOS = [
   {
     id: "psicanalise-clinica",
-    foto: "fotos/aula.jpg", fotoAlt: "Turma da aula de psicanálise ao redor da mesa", fotoPos: "50% 60%",
+    foto: "fotos/turma-certificado.jpg", fotoAlt: "Turma do projeto reunida, uma delas com o certificado", fotoPos: "50% 40%",
     caminho: "cursos",
     modalidade: "online",
     area: "Curso",
@@ -122,7 +122,7 @@ window.CURSOS = [
   },
   {
     id: "rodas-de-conversa",
-    foto: "fotos/roda.jpg", fotoAlt: "Duas mulheres conversam diante do painel do Mulheres em Ação", fotoPos: "50% 45%",
+    foto: "fotos/conversa.jpg", fotoAlt: "Mulheres sentadas conversando num encontro do projeto", fotoPos: "50% 50%",
     caminho: "tratamento",
     modalidade: "presencial",
     area: "Acolhimento",
@@ -226,12 +226,12 @@ window.cardPessoa = function (p, i) {
    Ponha o arquivo na pasta "fotos" e acrescente uma linha.
    ========================================================= */
 window.GALERIA = [
-  { foto: "fotos/piquenique.jpg", legenda: "Piquenique no Parque Lage", pos: "50% 60%" },
+  { foto: "fotos/juntas.jpg", legenda: "Juntas", pos: "50% 40%" },
   { foto: "fotos/turma-painel.jpg", legenda: "Encontro do projeto", pos: "50% 70%" },
-  { foto: "fotos/turma-certificado.jpg", legenda: "Turma reunida", pos: "50% 40%" },
+  { foto: "fotos/turma-sala.jpg", legenda: "Turma reunida", pos: "50% 50%" },
   { foto: "fotos/mesa.jpg", legenda: "Mesa de comunhão", pos: "50% 62%" },
   { foto: "fotos/gratidao.jpg", legenda: "Festa da gratidão", pos: "50% 48%" },
-  { foto: "fotos/encontro.jpg", legenda: "Mulheres do projeto", pos: "50% 25%" }
+  { foto: "fotos/piquenique-roda.jpg", legenda: "Piquenique", pos: "50% 60%" }
 ];
 /* ---------- ajudantes ---------- */
 window.zap = function (texto) {
