@@ -35,6 +35,7 @@
       <a href="#cursos">Cursos</a>
       <a href="#tratamento">Tratamento</a>
       <a href="#historia">O projeto</a>
+      <a href="#obra">A obra</a>
       <a href="#momentos">Momentos</a>
       <a href="#equipe">Quem somos</a>
     </nav>
@@ -126,18 +127,41 @@
     </div>
   </section>
 
-  <!-- a Jaqueline pediu (áudio de 29/12/2026): quem quer ajudar pode acompanhar a obra -->
+  <!-- a Jaqueline pediu (áudio de 29/12/2026): quem quer ajudar pode acompanhar a obra. Fotos em obra.js -->
   <section id="obra">
     <div class="wrap">
-      <div class="cabeca surge"><div><h2>A obra do <em>nosso espaço.</em></h2><p>Estamos ampliando o espaço do projeto. Quem quer ajudar pode acompanhar o que a gente está fazendo.</p></div>
-        <a class="btn btn-cheio" href="#" data-zap="Olá! Vim pelo site e quero ajudar na obra do Mulheres em Ação.">Quero ajudar na obra</a></div>
-      <div class="obra">
-        <figure class="surge"><img src="fotos/obra-telhado.jpg" loading="lazy" alt="Rapaz impermeabiliza a laje"><figcaption>Cuidando da laje</figcaption></figure>
-        <figure class="surge"><img src="fotos/obra-pintura.jpg" loading="lazy" alt="Rapaz numa escada pinta a parede de uma sala"><figcaption>Pintando as salas</figcaption></figure>
-        <figure class="surge"><img src="fotos/sala-verde.jpg" style="object-position:42% 50%" loading="lazy" alt="Sala nova com parede verde, ripado de madeira, mesa e planta"><figcaption>Sala ficando pronta</figcaption></figure>
+      <div class="obra-abre">
+        <div class="surge">
+          <h2>A obra do <em>nosso espaço.</em></h2>
+          <p class="conta">Estamos ampliando o espaço do projeto, para receber mais mulheres nos cursos, no tratamento e nos encontros. Veja como estava, o que já foi feito e o que está ficando pronto.</p>
+          <ul class="chips"><li>Piso e contrapiso</li><li>Paredes rebocadas</li><li>Telhado e laje</li><li>Pia e banheiro</li><li>Pintura das salas</li></ul>
+          <div class="acoes"><a class="btn btn-cheio" href="#" data-zap="Olá! Vim pelo site e quero ajudar na obra do Mulheres em Ação.">Quero ajudar na obra</a></div>
+        </div>
+        <img class="surge" src="fotos/obra/vigas.jpg" loading="lazy" alt="Homem numa escada trabalha no telhado do corredor em obra">
       </div>
+      <div class="etapa">
+        <div class="etapa-topo surge"><b>1</b><div><h3>Como estava</h3><p>Infiltração, reboco caindo e cômodos que precisavam de tudo.</p></div></div>
+        <div class="obra-grade antes" data-etapa="antes"></div>
+      </div>
+      <div class="etapa">
+        <div class="etapa-topo surge"><b>2</b><div><h3>Obra andando</h3><p>Quebra, entulho, material, telhado, laje e pintura.</p></div></div>
+        <div class="obra-grade andando" data-etapa="andando"></div>
+      </div>
+      <div class="etapa">
+        <div class="etapa-topo surge"><b>3</b><div><h3>Ficando pronto</h3><p>As primeiras salas já com cara de acolhimento.</p></div></div>
+        <div class="obra-grade pronto" data-etapa="pronto"></div>
+      </div>
+      <div class="obra-fim surge"><p>Quer ver a obra terminar? Toda ajuda conta.</p><a class="btn btn-claro" href="#" data-zap="Olá! Vim pelo site e quero ajudar na obra do Mulheres em Ação.">Falar no WhatsApp</a></div>
     </div>
   </section>
+
+  <dialog class="ampliada" id="ampliada-obra" aria-label="Foto da obra ampliada">
+    <button class="fechar" aria-label="Fechar">×</button>
+    <button class="nav ant" aria-label="Foto anterior">‹</button>
+    <button class="nav prox" aria-label="Próxima foto">›</button>
+    <img alt="">
+    <p></p>
+  </dialog>
 
   <section id="apoie" class="creme">
     <div class="wrap apoio">
@@ -269,5 +293,7 @@
   observarSurgir();
 })();
 </script>
+<script src="obra.js"></script>
+<script>observarSurgir();</script>
 </body>
 </html>

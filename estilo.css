@@ -117,11 +117,26 @@ h2 em{color:var(--acento)}
 
 .formatura{padding-top:0}
 
-.obra{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.obra img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--raio);transition:transform .5s}
-.obra figure{overflow:hidden}
-.obra figure:hover img{transform:scale(1.03)}
-.obra figcaption{font-family:var(--serif);font-weight:500;font-size:1.3rem;padding:14px 4px 0}
+/* a obra, em três etapas */
+.obra-abre{display:grid;grid-template-columns:1.15fr 1fr;gap:48px;align-items:center}
+.obra-abre > img{width:100%;height:520px;object-fit:cover;object-position:50% 40%;border-radius:28px}
+.obra-abre .chips{margin:22px 0 26px}
+.obra-abre .chips li{background:var(--creme)}
+.etapa{margin-top:58px}
+.etapa-topo{display:flex;gap:18px;align-items:flex-start;margin-bottom:22px;padding-top:26px;border-top:2px solid var(--rosa)}
+.etapa-topo > b{flex:none;width:44px;height:44px;border-radius:50%;background:var(--acento);color:#fff;display:grid;place-items:center;font-family:var(--serif);font-weight:500;font-size:1.3rem}
+.etapa-topo h3{font-weight:500;font-size:1.8rem}
+.etapa-topo p{color:var(--suave);margin-top:4px}
+.obra-grade{display:grid;gap:12px}
+.obra-grade.antes{grid-template-columns:repeat(6,1fr)}
+.obra-grade.andando{grid-template-columns:repeat(5,1fr)}
+.obra-grade.pronto{grid-template-columns:repeat(4,1fr)}
+.obra-foto{display:block;width:100%;padding:0;text-align:left;cursor:zoom-in}
+.obra-foto img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px;transition:transform .3s,box-shadow .3s}
+.obra-foto:hover img{transform:translateY(-5px);box-shadow:var(--sombra-forte)}
+.obra-foto span{display:block;font-weight:600;font-size:.93rem;line-height:1.3;padding:10px 2px 0}
+.obra-fim{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;margin-top:52px;background:var(--acento);color:#fff;border-radius:24px;padding:28px 34px}
+.obra-fim p{font-family:var(--serif);font-size:1.6rem;line-height:1.2}
 
 /* momentos */
 .mosaico{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
@@ -255,7 +270,8 @@ blockquote cite{display:block;font:600 .95rem var(--sans);color:var(--suave);mar
   .gente{grid-template-columns:1fr;gap:26px}
 }
 @media(max-width:860px){
-  .historia,.apoio{grid-template-columns:1fr;gap:26px}
+  .historia,.apoio,.obra-abre{grid-template-columns:1fr;gap:26px}
+  .obra-grade.antes,.obra-grade.andando,.obra-grade.pronto{grid-template-columns:repeat(3,1fr)}
   .linha{grid-template-columns:1fr;margin-top:36px;border-left:2px solid var(--rosa);margin-left:8px}
   .linha li{border:0;padding:0 0 26px 28px}
   .linha li:last-child{padding-bottom:0}
@@ -269,6 +285,13 @@ blockquote cite{display:block;font:600 .95rem var(--sans);color:var(--suave);mar
 }
 @media(max-width:640px){
   .wrap{padding:0 22px}
+  .obra-abre > img{height:320px}
+  .etapa{margin-top:40px}
+  .etapa-topo h3{font-size:1.45rem}
+  .obra-grade.antes,.obra-grade.andando,.obra-grade.pronto{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 -22px;padding:4px 22px 8px;scroll-padding-left:22px;scrollbar-width:none}
+  .obra-grade::-webkit-scrollbar{display:none}
+  .obra-grade .obra-foto{flex:0 0 66%;scroll-snap-align:start}
+  .obra-fim{padding:24px 22px}
   .topo .wrap{height:66px}.menu{top:66px}html{scroll-padding-top:66px}
   .topo .btn-zap-topo{display:none}
   .marca img{width:40px}.marca b{font-size:1.12rem}
@@ -278,9 +301,6 @@ blockquote cite{display:block;font:600 .95rem var(--sans);color:var(--suave);mar
   /* no celular os cards e os momentos passam de lado */
   .fazer{grid-template-columns:1fr;gap:18px}
   .fazer img{aspect-ratio:16/10}
-  .obra{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -22px;padding:0 22px 6px;scroll-padding-left:22px;scrollbar-width:none}
-  .obra::-webkit-scrollbar{display:none}
-  .obra figure{flex:0 0 80%;scroll-snap-align:start}
   .cards,.mosaico{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -22px;padding:0 22px 6px;scroll-padding-left:22px;scrollbar-width:none}
   .cards::-webkit-scrollbar,.mosaico::-webkit-scrollbar{display:none}
   .cards .card,.mosaico .foto-item,.pessoas .pessoa{flex:0 0 82%;scroll-snap-align:start}
