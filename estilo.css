@@ -154,8 +154,39 @@ h2 em{color:var(--acento)}
 .testemunho p{color:var(--suave);margin-bottom:10px}
 .testemunho p b{color:var(--vinho)}
 .testemunho .seta{margin-top:8px}
-.passo-a-passo{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.passo-a-passo{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:passo}
+.passo-a-passo .obra-foto{display:flex;flex-direction:column;position:relative;counter-increment:passo}
 .passo-a-passo img{aspect-ratio:1}
+.passo-a-passo .obra-foto::before{content:counter(passo);position:absolute;z-index:1;top:10px;left:10px;width:30px;height:30px;border-radius:50%;background:#ffc36b;color:var(--vinho);display:grid;place-items:center;font-weight:700;font-size:.9rem;box-shadow:0 4px 12px rgba(0,0,0,.28)}
+.passo-a-passo .obra-foto:last-child{grid-column:2/4;grid-row:2/4}
+.passo-a-passo .obra-foto:last-child img{flex:1;min-height:0;aspect-ratio:auto;height:100%;outline:3px solid #ffc36b;outline-offset:-3px}
+.passo-a-passo .obra-foto:last-child::after{content:"Hoje, outra pessoa";position:absolute;z-index:1;right:12px;top:12px;background:#ffc36b;color:var(--vinho);border-radius:999px;padding:6px 14px;font-weight:700;font-size:.85rem}
+/* testemunho: fundo quente */
+.testemunho{color:#fff;border:0;background:radial-gradient(120% 90% at 0% 0%,#c4485f 0%,transparent 55%),radial-gradient(90% 80% at 100% 100%,#a8502f 0%,transparent 60%),#5e1a35;box-shadow:0 30px 60px -30px rgba(94,26,53,.6)}
+.testemunho small{color:#ffd9a0}
+.testemunho h3{color:#fff;font-size:clamp(2.2rem,4.2vw,3.3rem)}
+.testemunho h3 + p,.testemunho .relato p{color:rgba(255,255,255,.88)}
+.testemunho .relato p:last-of-type{font-family:var(--serif);font-style:italic;font-size:1.5rem;line-height:1.3;border-left:4px solid #ffc36b;padding-left:18px;margin:20px 0}
+.testemunho p b{color:#fff;font-weight:400}
+.testemunho .seta{color:#ffd9a0}
+/* ação social: bloco vivo */
+.social{background:linear-gradient(135deg,#ffe3c2 0%,#ffd3c4 52%,#f8cdd8 100%);border-radius:28px;padding:34px}
+.social-topo{margin-bottom:22px}
+.social-topo h3{font-size:.95rem;font-family:var(--sans);font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--acento)}
+.social-topo p{font-family:var(--serif);font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.12;color:var(--vinho);margin-top:8px;max-width:17em}
+.social-topo em{color:var(--acento)}
+.mosaico-social{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:12px}
+.mosaico-social .obra-foto{position:relative;border-radius:18px;overflow:hidden;min-height:0}
+.mosaico-social .obra-foto:first-child{grid-column:span 2;grid-row:span 2}
+.mosaico-social img{width:100%;height:100%;aspect-ratio:auto}
+.mosaico-social .obra-foto span{position:absolute;inset:auto 0 0;padding:34px 14px 12px;color:#fff;background:linear-gradient(0deg,rgba(36,12,22,.82),transparent)}
+.dons{list-style:none;display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-top:16px}
+.dons li{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:8px;text-align:center;background:#fff;border-radius:18px;padding:16px 8px;font-weight:600;font-size:.9rem;line-height:1.25;color:var(--vinho);box-shadow:0 10px 24px -16px rgba(94,26,53,.55);transition:transform .25s}
+.dons li:hover{transform:translateY(-4px)}
+.dons i{font-style:normal;font-size:1.5rem;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:#ffe0b8}
+.dons li:nth-child(3n+2) i{background:#ffd0d6}
+.dons li:nth-child(3n) i{background:#d9ecd9}
+@media(max-width:860px){.dons{grid-template-columns:repeat(4,1fr)}}
 .logo-rodape{width:170px;height:auto;border-radius:18px}
 
 /* mães atípicas */
@@ -326,8 +357,19 @@ blockquote cite{display:block;font:600 .95rem var(--sans);color:var(--suave);mar
   .mural::-webkit-scrollbar{display:none}
   .mural .obra-foto{flex:0 0 auto;width:min(calc(var(--r) * 250px),82vw);scroll-snap-align:start}
   .mural img{aspect-ratio:auto;height:250px}
-  .testemunho{padding:24px 18px;margin-top:40px}
-  .passo-a-passo{grid-template-columns:1fr 1fr;gap:10px}
+  .testemunho{padding:26px 16px;margin-top:28px}
+  .passo-a-passo{grid-template-columns:repeat(6,1fr);gap:8px}.passo-a-passo .obra-foto{grid-column:span 3}.passo-a-passo .obra-foto:nth-child(n+3):nth-child(-n+5){grid-column:span 2}.passo-a-passo .obra-foto span{font-size:.8rem}
+  .passo-a-passo .obra-foto:last-child{grid-column:1/-1;grid-row:auto}
+  .passo-a-passo .obra-foto:last-child img{aspect-ratio:1;height:auto}
+  .social{padding:24px 14px;margin-left:-8px;margin-right:-8px}
+  .mosaico-social{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:8px}
+  .mosaico-social .obra-foto:first-child{grid-row:span 1;grid-column:1/-1}
+  .mosaico-social .obra-foto:first-child{height:230px}
+  .mosaico-social{grid-auto-rows:auto}
+  .mosaico-social .obra-foto{height:150px}
+  .mosaico-social .obra-foto span{font-size:.8rem;padding:28px 10px 9px}
+  .dons{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+  .dons li{flex:0 0 calc(33.333% - 6px);padding:12px 6px;font-size:.8rem}
   .topo .wrap{height:66px}.menu{top:66px}html{scroll-padding-top:66px}
   .topo .btn-zap-topo{display:none}
   .marca img{width:40px}.marca b{font-size:1.12rem}
