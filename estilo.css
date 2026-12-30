@@ -136,7 +136,7 @@ h2 em{color:var(--acento)}
 .marco img{aspect-ratio:21/9;border-radius:22px}
 .marco .obra-foto span{position:absolute;inset:auto 0 0;padding:60px 28px 22px;background:linear-gradient(0deg,rgba(36,22,27,.82),transparent);color:#fff;font-family:var(--serif);font-weight:400;font-size:clamp(1.3rem,3vw,2.2rem)}
 .mural{display:flex;flex-wrap:wrap;align-items:flex-start;gap:12px;margin-top:12px}
-.mural[data-etapa="palestras"]{--h:220px}
+.mural[data-etapa="palestras"]{--h:340px}
 .mural .obra-foto{flex:var(--r) 1 calc(var(--r) * var(--h,260px));min-width:0}
 .mural img{aspect-ratio:var(--r);height:auto;max-height:520px}
 .etapa > .chips{margin-top:18px}
@@ -147,7 +147,7 @@ h2 em{color:var(--acento)}
 .testemunho p{color:var(--suave);margin-bottom:10px}
 .testemunho p b{color:var(--vinho)}
 .testemunho .seta{margin-top:8px}
-.passo-a-passo{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.passo-a-passo{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .passo-a-passo img{aspect-ratio:1}
 .logo-rodape{width:170px;height:auto;border-radius:18px}
 
@@ -279,6 +279,7 @@ blockquote cite{display:block;font:600 .95rem var(--sans);color:var(--suave);mar
   .historia,.apoio,.obra-abre{grid-template-columns:1fr;gap:26px}
   .obra-grade.antes,.obra-grade.andando,.obra-grade.pronto{grid-template-columns:repeat(3,1fr)}
   .testemunho{grid-template-columns:1fr;gap:22px}
+  .mural[data-etapa="palestras"]{--h:220px}
   .linha{grid-template-columns:1fr;margin-top:36px;border-left:2px solid var(--rosa);margin-left:8px}
   .linha li{border:0;padding:0 0 26px 28px}
   .linha li:last-child{padding-bottom:0}
@@ -306,7 +307,7 @@ blockquote cite{display:block;font:600 .95rem var(--sans);color:var(--suave);mar
   .mural .obra-foto{flex:0 0 auto;width:min(calc(var(--r) * 250px),82vw);scroll-snap-align:start}
   .mural img{aspect-ratio:auto;height:250px}
   .testemunho{padding:24px 18px;margin-top:40px}
-  .passo-a-passo{gap:10px}
+  .passo-a-passo{grid-template-columns:1fr 1fr;gap:10px}
   .topo .wrap{height:66px}.menu{top:66px}html{scroll-padding-top:66px}
   .topo .btn-zap-topo{display:none}
   .marca img{width:40px}.marca b{font-size:1.12rem}

@@ -35,6 +35,12 @@ window.FEITOS = {
       "r": 1.331
     },
     {
+      "foto": "fotos/feitos/abraco.jpg",
+      "legenda": "Acolhimento na roda",
+      "pos": "50% 35%",
+      "r": 0.75
+    },
+    {
       "foto": "fotos/feitos/falando-gratidao.jpg",
       "legenda": "Encontro da gratidão",
       "pos": "50% 50%",
@@ -75,8 +81,14 @@ window.FEITOS = {
   ],
   "cuidado": [
     {
-      "foto": "fotos/feitos/cuidado-1.jpg",
+      "foto": "fotos/feitos/cuidado-0.jpg",
       "legenda": "Como ela chegou",
+      "pos": "50% 50%",
+      "r": 1.251
+    },
+    {
+      "foto": "fotos/feitos/cuidado-1.jpg",
+      "legenda": "Antes do corte",
       "pos": "50% 50%",
       "r": 0.951
     },
@@ -85,6 +97,12 @@ window.FEITOS = {
       "legenda": "O corte",
       "pos": "50% 50%",
       "r": 1.304
+    },
+    {
+      "foto": "fotos/feitos/cuidado-5.jpg",
+      "legenda": "O que saiu",
+      "pos": "50% 50%",
+      "r": 1.386
     },
     {
       "foto": "fotos/feitos/cuidado-3.jpg",
@@ -147,6 +165,12 @@ window.FEITOS = {
       "legenda": "Lembranças da festa",
       "pos": "50% 50%",
       "r": 0.752
+    },
+    {
+      "foto": "fotos/feitos/amigas.jpg",
+      "legenda": "Amigas do projeto",
+      "pos": "50% 60%",
+      "r": 1.006
     }
   ]
 };
