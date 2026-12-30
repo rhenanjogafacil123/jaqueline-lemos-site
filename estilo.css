@@ -161,14 +161,22 @@ h2 em{color:var(--acento)}
 .passo-a-passo .obra-foto:last-child{grid-column:2/4;grid-row:2/4}
 .passo-a-passo .obra-foto:last-child img{flex:1;min-height:0;aspect-ratio:auto;height:100%;outline:3px solid #ffc36b;outline-offset:-3px}
 .passo-a-passo .obra-foto:last-child::after{content:"Hoje, outra pessoa";position:absolute;z-index:1;right:12px;top:12px;background:#ffc36b;color:var(--vinho);border-radius:999px;padding:6px 14px;font-weight:700;font-size:.85rem}
-/* testemunho: fundo quente */
-.testemunho{color:#fff;border:0;background:radial-gradient(120% 90% at 0% 0%,#c4485f 0%,transparent 55%),radial-gradient(90% 80% at 100% 100%,#a8502f 0%,transparent 60%),#5e1a35;box-shadow:0 30px 60px -30px rgba(94,26,53,.6)}
-.testemunho small{color:#ffd9a0}
-.testemunho h3{color:#fff;font-size:clamp(2.2rem,4.2vw,3.3rem)}
-.testemunho h3 + p,.testemunho .relato p{color:rgba(255,255,255,.88)}
-.testemunho .relato p:last-of-type{font-family:var(--serif);font-style:italic;font-size:1.5rem;line-height:1.3;border-left:4px solid #ffc36b;padding-left:18px;margin:20px 0}
-.testemunho p b{color:#fff;font-weight:400}
-.testemunho .seta{color:#ffd9a0}
+/* testemunho: claro, com flores e passarinho */
+.testemunho{position:relative;margin-top:104px;padding:58px 44px;border:2px solid #f2d3d0;background:radial-gradient(70% 60% at 100% 0%,#ffe9d6 0%,transparent 70%),radial-gradient(70% 60% at 0% 100%,#fde0e6 0%,transparent 70%),#fffaf6;box-shadow:0 30px 60px -36px rgba(138,34,70,.4)}
+.testemunho h3{font-size:clamp(2.2rem,4.2vw,3.3rem);color:var(--vinho)}
+.testemunho .relato p:last-of-type{font-family:var(--serif);font-style:italic;font-size:1.5rem;line-height:1.3;border-left:4px solid #f2b84b;padding-left:18px;margin:20px 0}
+.testemunho p b{color:var(--acento);font-weight:400}
+.enfeite{position:absolute;pointer-events:none;height:auto;z-index:2}
+.ramo-1{width:190px;top:-26px;left:-26px}
+.ramo-2{width:190px;bottom:-26px;right:-26px;rotate:180deg}
+.passaro{width:176px;top:-88px;right:60px}
+.borboleta{width:52px;top:-34px;left:46%}
+@media(prefers-reduced-motion:no-preference){
+  .passaro{animation:balanco 5s ease-in-out infinite;transform-origin:50% 90%}
+  .borboleta{animation:voar 7s ease-in-out infinite}
+}
+@keyframes balanco{50%{rotate:-3deg}}
+@keyframes voar{50%{translate:14px -10px;rotate:10deg}}
 /* ação social: bloco vivo */
 .social{background:linear-gradient(135deg,#ffe3c2 0%,#ffd3c4 52%,#f8cdd8 100%);border-radius:28px;padding:34px}
 .social-topo{margin-bottom:22px}
@@ -357,7 +365,11 @@ blockquote cite{display:block;font:600 .95rem var(--sans);color:var(--suave);mar
   .mural::-webkit-scrollbar{display:none}
   .mural .obra-foto{flex:0 0 auto;width:min(calc(var(--r) * 250px),82vw);scroll-snap-align:start}
   .mural img{aspect-ratio:auto;height:250px}
-  .testemunho{padding:26px 16px;margin-top:28px}
+  .testemunho{padding:66px 16px 58px;margin-top:84px}
+  .ramo-1,.ramo-2{width:112px}
+  .ramo-1{top:-16px;left:-16px}.ramo-2{bottom:-16px;right:-16px}
+  .passaro{width:128px;top:-66px;right:6px}
+  .borboleta{width:40px;top:-22px;left:40%}
   .passo-a-passo{grid-template-columns:repeat(6,1fr);gap:8px}.passo-a-passo .obra-foto{grid-column:span 3}.passo-a-passo .obra-foto:nth-child(n+3):nth-child(-n+5){grid-column:span 2}.passo-a-passo .obra-foto span{font-size:.8rem}
   .passo-a-passo .obra-foto:last-child{grid-column:1/-1;grid-row:auto}
   .passo-a-passo .obra-foto:last-child img{aspect-ratio:1;height:auto}
