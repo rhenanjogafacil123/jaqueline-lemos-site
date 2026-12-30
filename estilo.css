@@ -170,6 +170,7 @@ h2 em{color:var(--acento)}
 .ramo-1{width:190px;top:-26px;left:-26px}
 .ramo-2{width:190px;bottom:-26px;right:-26px;rotate:180deg}
 .passaro{width:176px;top:-88px;right:60px}
+#feitos{overflow-x:clip}
 .bicho{position:absolute;width:64px;translate:-50% -50%;pointer-events:none;z-index:3;filter:drop-shadow(0 5px 5px rgba(90,26,53,.2))}
 .bicho svg{display:block;width:100%;height:auto;overflow:visible}
 .bicho .asa{transform-origin:0 0}
