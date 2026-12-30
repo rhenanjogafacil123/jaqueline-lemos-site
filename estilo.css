@@ -170,13 +170,16 @@ h2 em{color:var(--acento)}
 .ramo-1{width:190px;top:-26px;left:-26px}
 .ramo-2{width:190px;bottom:-26px;right:-26px;rotate:180deg}
 .passaro{width:176px;top:-88px;right:60px}
-.borboleta{width:52px;top:-34px;left:46%}
+.bicho{position:absolute;width:64px;translate:-50% -50%;pointer-events:none;z-index:3;filter:drop-shadow(0 5px 5px rgba(90,26,53,.2))}
+.bicho svg{display:block;width:100%;height:auto;overflow:visible}
+.bicho .asa{transform-origin:0 0}
 @media(prefers-reduced-motion:no-preference){
   .passaro{animation:balanco 5s ease-in-out infinite;transform-origin:50% 90%}
-  .borboleta{animation:voar 7s ease-in-out infinite}
+  .bicho .asa{animation:bater .9s ease-in-out infinite alternate}
+  .bicho.voando .asa{animation-duration:.16s}
 }
 @keyframes balanco{50%{rotate:-3deg}}
-@keyframes voar{50%{translate:14px -10px;rotate:10deg}}
+@keyframes bater{to{transform:scaleX(.45)}}
 /* ação social: bloco vivo */
 .social{background:linear-gradient(135deg,#ffe3c2 0%,#ffd3c4 52%,#f8cdd8 100%);border-radius:28px;padding:34px}
 .social-topo{margin-bottom:22px}
@@ -369,7 +372,7 @@ blockquote cite{display:block;font:600 .95rem var(--sans);color:var(--suave);mar
   .ramo-1,.ramo-2{width:112px}
   .ramo-1{top:-16px;left:-16px}.ramo-2{bottom:-16px;right:-16px}
   .passaro{width:128px;top:-66px;right:6px}
-  .borboleta{width:40px;top:-22px;left:40%}
+  .bicho{width:44px}
   .passo-a-passo{grid-template-columns:repeat(6,1fr);gap:8px}.passo-a-passo .obra-foto{grid-column:span 3}.passo-a-passo .obra-foto:nth-child(n+3):nth-child(-n+5){grid-column:span 2}.passo-a-passo .obra-foto span{font-size:.8rem}
   .passo-a-passo .obra-foto:last-child{grid-column:1/-1;grid-row:auto}
   .passo-a-passo .obra-foto:last-child img{aspect-ratio:1;height:auto}
