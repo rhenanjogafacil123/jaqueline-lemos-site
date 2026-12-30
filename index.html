@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="fotos/abertura-turma.jpg">
+<link rel="preload" as="image" href="fotos/roda-do-abraco.jpg">
 <link rel="stylesheet" href="estilo.css">
 <script src="cursos.js"></script>
 </head>
@@ -35,8 +35,8 @@
       <a href="#cursos">Cursos</a>
       <a href="#tratamento">Tratamento</a>
       <a href="#historia">O projeto</a>
+      <a href="#feitos">O que fazemos</a>
       <a href="#obra">A obra</a>
-      <a href="#momentos">Momentos</a>
       <a href="#equipe">Quem somos</a>
     </nav>
     <div class="topo-acoes">
@@ -58,7 +58,8 @@
       </div>
     </div>
     <div class="foto-abertura">
-      <img src="fotos/abertura-turma.jpg" width="1056" height="759" alt="Mulheres do projeto, de camisa rosa, com os braços para o alto">
+      <img src="fotos/roda-do-abraco.jpg" width="1600" height="1200" style="object-position:50% 45%" alt="Roda de conversa do projeto: mulheres se abraçando, no salão">
+      <img class="segunda" src="fotos/roda-cadeiras.jpg" width="726" height="544" alt="Palestra em roda, diante do painel do Mulheres em Ação">
     </div>
   </section>
 
@@ -100,7 +101,7 @@
   <section id="historia">
     <div class="wrap">
       <div class="historia">
-        <img class="surge" src="fotos/roda-do-abraco.jpg" width="1400" height="1050" loading="lazy" alt="Mulheres em roda, cada uma abraçando a si mesma, num encontro do projeto">
+        <img class="surge" src="fotos/feitos/turma-painel.jpg" width="1400" height="1050" loading="lazy" alt="Grupo grande de mulheres reunido diante do painel do projeto">
         <div class="surge">
           <h2>Nasceu numa <em>roda de amigas.</em></h2>
           <p class="conta">Em 2020, uma amiga ficou doente. As outras passaram a se reunir na casa da Jaqueline para levar alegria, apoio e carinho.</p>
@@ -116,13 +117,40 @@
     </div>
   </section>
 
-  <section id="fazemos" class="creme">
+  <!-- o que o projeto já fez: fotos em feitos.js, temas do artigo e dos áudios da Jaqueline -->
+  <section id="feitos" class="creme">
     <div class="wrap">
-      <div class="cabeca surge"><div><h2>O que a gente <em>faz.</em></h2><p>Apoio, vínculo e autoestima para mulheres jovens e adultas, também para quem vive uma situação difícil.</p></div></div>
-      <div class="fazer">
-        <article class="surge"><img src="fotos/roda-cadeiras.jpg" loading="lazy" alt="Mulheres sentadas em roda, ouvindo, diante do painel do projeto"><div><h3>Rodas e palestras</h3><p>Os temas saem da vida real, e as participantes também sugerem.</p><ul class="chips"><li>Casamento</li><li>Educação financeira</li><li>Educação sexual</li><li>Beleza e bem-estar</li><li>Leitura</li><li>Gastronomia</li></ul></div></article>
-        <article class="surge"><img src="fotos/praca.jpg" loading="lazy" alt="Fila de pessoas numa ação à noite na praça"><div><h3>Dias de ação social</h3><p>Cada mulher oferece o que sabe fazer para ajudar outra.</p><ul class="chips"><li>Cabelo</li><li>Unhas</li><li>Sobrancelha</li><li>Exame de vista</li><li>Medição de pressão</li><li>Documentos</li><li>Costura e bordado</li></ul></div></article>
-        <article class="surge"><img src="fotos/piquenique-novo.jpg" style="object-position:50% 78%" loading="lazy" alt="Mulheres num piquenique ao ar livre, entre coqueiros"><div><h3>Passeios</h3><p>Primeiro volta a autoestima. Depois, a vontade de sair, rir e conviver.</p><ul class="chips"><li>Penedo</li><li>Parque Lage</li></ul></div></article>
+      <div class="cabeca surge"><div><h2>O que a gente <em>já fez.</em></h2><p>Palestra, roda de conversa, ação na rua, cuidado com o cabelo, churrasco e passeio. O projeto acontece dentro e fora do salão.</p></div></div>
+
+      <div class="etapa">
+        <div class="etapa-topo surge"><div><h3>Palestras e rodas de conversa</h3><p>Os temas saem da vida real, e as participantes também sugerem.</p></div></div>
+        <div class="marco" data-etapa="marco"></div>
+        <div class="mural" data-etapa="palestras"></div>
+        <ul class="chips"><li>Casamento</li><li>Educação financeira</li><li>Educação sexual</li><li>Beleza e bem-estar</li><li>Leitura</li><li>Gastronomia</li></ul>
+      </div>
+
+      <div class="etapa">
+        <div class="etapa-topo surge"><div><h3>Ação social</h3><p>Cada mulher oferece o que sabe fazer para ajudar outra.</p></div></div>
+        <div class="mural" data-etapa="social"></div>
+        <ul class="chips"><li>Cabelo</li><li>Unhas</li><li>Sobrancelha</li><li>Exame de vista</li><li>Medição de pressão</li><li>Documentos</li><li>Costura e bordado</li></ul>
+      </div>
+
+      <article class="testemunho surge">
+        <div class="relato">
+          <small>Testemunho · ação social e acolhimento</small>
+          <h3>Ela voltou a se cuidar.</h3>
+          <p>Ela enfrentava uma depressão e estava há quase três anos sem conseguir lavar e pentear o cabelo.</p>
+          <p>Com calma, o cabelo foi cortado, lavado e cuidado. Não foi só beleza: foi acolhimento.</p>
+          <p><b>Hoje, graças a Deus, ela é outra pessoa.</b></p>
+          <a class="seta" href="https://www.instagram.com/mulheres_emacaooficial/" target="_blank" rel="noopener">Ver os depoimentos no Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="passo-a-passo" data-etapa="cuidado"></div>
+      </article>
+
+      <div class="etapa">
+        <div class="etapa-topo surge"><div><h3>Festas, churrasco e passeios</h3><p>Todo verão tem churrasco na piscina: a gente fecha o espaço e cada uma leva alguma coisa.</p></div></div>
+        <div class="mural" data-etapa="passeios"></div>
+        <ul class="chips"><li>Penedo</li><li>Cabo Frio</li><li>Campos do Jordão</li><li>Parque Lage</li></ul>
       </div>
     </div>
   </section>
@@ -175,26 +203,10 @@
     </div>
   </section>
 
-  <!-- para trocar as fotos: pasta "fotos" e lista GALERIA no cursos.js -->
-  <section id="momentos" class="creme">
-    <div class="wrap">
-      <div class="cabeca surge"><div><h2>Momentos <em>do projeto.</em></h2><p>Passeios, encontros e rodas de conversa.</p></div><a class="seta" href="https://www.instagram.com/mulheres_emacaooficial/" target="_blank" rel="noopener">Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-      <div class="mosaico" id="mosaico"></div>
-    </div>
-  </section>
-
-  <dialog class="ampliada" id="ampliada" aria-label="Foto ampliada">
-    <button class="fechar" aria-label="Fechar">×</button>
-    <button class="nav ant" aria-label="Foto anterior">‹</button>
-    <button class="nav prox" aria-label="Próxima foto">›</button>
-    <img alt="">
-    <p></p>
-  </dialog>
-
   <section id="palestras">
     <div class="wrap">
       <a class="convite surge" href="curso.html?c=palestras">
-        <img src="fotos/auditorio.jpg" style="object-position:50% 70%" loading="lazy" alt="Auditório cheio num evento do Mulheres em Ação">
+        <img src="fotos/evento.jpg" style="object-position:50% 45%" loading="lazy" alt="Muitas mulheres de pé num evento do Mulheres em Ação">
         <span class="lado"><b>Leve o projeto ao seu grupo</b><span>Palestras sobre autoestima e saúde emocional para empresas, escolas, igrejas e grupos de mulheres.</span><span class="seta">Palestras e eventos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
       </a>
     </div>
@@ -237,7 +249,7 @@
 <footer class="rodape-site">
   <div class="wrap">
     <div class="colunas">
-      <div><b>Mulheres em Ação</b><p>Permita-se ser curada.</p></div>
+      <div><img class="logo-rodape" src="fotos/logo.jpg" width="500" height="500" loading="lazy" alt="Mulheres em Ação. Permita-se ser curada."></div>
       <div><h4>Cursos</h4><a href="curso.html?c=psicanalise-clinica">Psicanálise Clínica</a><a href="curso.html?c=neurociencia">Neurociência</a><a href="curso.html?c=lideranca-feminina">Liderança Feminina</a><a href="curso.html?c=independencia-emocional">Independência Emocional</a><a href="curso.html?c=unhas">Design de Unhas</a></div>
       <div><h4>Tratamento</h4><a href="curso.html?c=atendimento">Atendimento individual</a><a href="curso.html?c=maes-atipicas">Mães atípicas</a><a href="curso.html?c=rodas-de-conversa">Rodas de conversa</a><a href="curso.html?c=palestras">Palestras</a></div>
       <div><h4>Contato</h4><a href="#" data-zap="Olá! Vim pelo site do Mulheres em Ação.">(21) 98122-1802</a><a href="https://www.instagram.com/mulheres_emacaooficial/" target="_blank" rel="noopener">@mulheres_emacaooficial</a></div>
@@ -256,43 +268,14 @@
   document.getElementById("lista-equipe").innerHTML = EQUIPE.map(cardPessoa).join("");
   document.querySelector(".zap-flutua").innerHTML = ICONES.zap;
   /* links antigos seguem valendo */
-  var novo = { "#online": "cursos", "#caminhos": "cursos", "#presencial": "tratamento", "#presencial-cursos": "tratamento", "#jaqueline": "equipe" }[location.hash];
+  var novo = { "#online": "cursos", "#caminhos": "cursos", "#presencial": "tratamento", "#presencial-cursos": "tratamento", "#jaqueline": "equipe", "#fazemos": "feitos", "#momentos": "feitos" }[location.hash];
   if (novo) location.replace("#" + novo);
-
-  /* ----- galeria ----- */
-  var mosaico = document.getElementById("mosaico");
-  var fotos = GALERIA.filter(function(g){ return g.foto; });
-  mosaico.innerHTML = fotos.map(function(g, i){
-    return '<button class="foto-item surge" data-i="' + i + '" aria-label="Ampliar: ' + g.legenda + '">' +
-      '<img src="' + g.foto + '" alt="' + g.legenda + '" style="object-position:' + (g.pos || "50% 50%") + '" loading="lazy"><span class="leg">' + g.legenda + '</span></button>';
-  }).join("");
-
-  var dlg = document.getElementById("ampliada"), atual = 0;
-  function visiveis(){ return Array.prototype.filter.call(mosaico.querySelectorAll("button.foto-item"), function(x){ return !x.classList.contains("some"); }); }
-  function mostrar(idx){
-    var g = fotos[idx]; atual = idx;
-    dlg.querySelector("img").src = g.foto; dlg.querySelector("img").alt = g.legenda;
-    dlg.querySelector("p").innerHTML = g.legenda;
-  }
-  function passo(d){
-    var v = visiveis().map(function(x){ return +x.dataset.i; });
-    if (!v.length) return;
-    var p = v.indexOf(atual); mostrar(v[(p + d + v.length) % v.length]);
-  }
-  mosaico.addEventListener("click", function(e){
-    var b = e.target.closest("button.foto-item"); if (!b) return;
-    mostrar(+b.dataset.i); dlg.showModal();
-  });
-  dlg.querySelector(".fechar").onclick = function(){ dlg.close(); };
-  dlg.querySelector(".ant").onclick = function(){ passo(-1); };
-  dlg.querySelector(".prox").onclick = function(){ passo(1); };
-  dlg.addEventListener("click", function(e){ if (e.target === dlg) dlg.close(); });
-  dlg.addEventListener("keydown", function(e){ if (e.key === "ArrowLeft") passo(-1); if (e.key === "ArrowRight") passo(1); });
 
   document.querySelectorAll(".ajuda [data-zap]").forEach(function(a){ a.href = zap(a.dataset.zap); a.target = "_blank"; a.rel = "noopener"; });
   observarSurgir();
 })();
 </script>
+<script src="feitos.js"></script>
 <script src="obra.js"></script>
 <script>observarSurgir();</script>
 </body>

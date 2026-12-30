@@ -221,21 +221,6 @@ window.cardPessoa = function (p, i) {
     '<h3>' + p.nome + '</h3><p>' + p.texto + '</p>' + insta + '</div></article>';
 };
 
-/* =========================================================
-   GALERIA — só fotos de atividades do próprio projeto, aprovadas pela Jaqueline.
-   Ponha o arquivo na pasta "fotos" e acrescente uma linha.
-   ========================================================= */
-window.GALERIA = [
-  { foto: "fotos/juntas.jpg", legenda: "Juntas", pos: "50% 40%" },
-  { foto: "fotos/turma-painel.jpg", legenda: "Encontro do projeto", pos: "50% 70%" },
-  { foto: "fotos/turma-sala.jpg", legenda: "Turma reunida", pos: "50% 50%" },
-  { foto: "fotos/mesa.jpg", legenda: "Mesa de comunhão", pos: "50% 62%" },
-  { foto: "fotos/gratidao.jpg", legenda: "Festa da gratidão", pos: "50% 48%" },
-  { foto: "fotos/piquenique-roda.jpg", legenda: "Piquenique", pos: "50% 60%" },
-  { foto: "fotos/panetones.jpg", legenda: "Entrega de panetones", pos: "50% 45%" },
-  { foto: "fotos/quentinhas.jpg", legenda: "Quentinhas", pos: "50% 62%" },
-  { foto: "fotos/evento.jpg", legenda: "Evento do projeto", pos: "50% 60%" }
-];
 /* ---------- ajudantes ---------- */
 window.zap = function (texto) {
   return "https://wa.me/" + window.ZAP + "?text=" + encodeURIComponent(texto);

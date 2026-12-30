@@ -50,8 +50,9 @@ section{padding:84px 0}
 .abertura h1 em{display:block;color:var(--acento)}
 .abertura p{font-size:1.14rem;max-width:27em;color:var(--suave);margin:22px 0 30px}
 .acoes{display:flex;gap:12px;flex-wrap:wrap}
-.foto-abertura{overflow:hidden;height:100%;border-radius:60px 0 0 0}
+.foto-abertura{position:relative;overflow:hidden;height:100%;border-radius:60px 0 0 0}
 .foto-abertura img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.foto-abertura .segunda{position:absolute;inset:0;opacity:0;object-position:50% 55%}
 
 /* cards: foto em cima, texto e botão embaixo */
 h2 em{color:var(--acento)}
@@ -61,7 +62,7 @@ h2 em{color:var(--acento)}
 .card:hover{transform:translateY(-6px);box-shadow:var(--sombra-forte)}
 .card-foto{position:relative;display:block;overflow:hidden;aspect-ratio:4/3}
 .card-foto img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease-out}
-.card:hover .card-foto img,.convite:hover img,.foto-item:hover img{transform:scale(1.05)}
+.card:hover .card-foto img,.convite:hover img{transform:scale(1.05)}
 .selo{position:absolute;left:14px;top:14px;background:#fff;border-radius:999px;padding:5px 13px;font-size:.84rem;font-weight:600}
 .card-corpo{display:flex;flex-direction:column;flex:1;padding:22px 22px 24px}
 .card h3{font-weight:500;font-size:1.5rem;line-height:1.15;margin-bottom:8px}
@@ -97,14 +98,6 @@ h2 em{color:var(--acento)}
 .linha h3{font:600 1.05rem var(--sans);letter-spacing:0;margin:10px 0 4px}
 .linha p{color:var(--suave)}
 
-/* o que a gente faz */
-.fazer{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.fazer article{background:#fff;border-radius:var(--raio);overflow:hidden;transition:transform .3s,box-shadow .3s}
-.fazer article:hover{transform:translateY(-6px);box-shadow:var(--sombra-forte)}
-.fazer img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 45%}
-.fazer article > div{padding:22px 22px 26px}
-.fazer h3,.apoio li h3{font-weight:500;font-size:1.5rem;margin-bottom:8px}
-.fazer p,.apoio li p{color:var(--suave)}
 .chips{list-style:none;display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
 .chips li{background:var(--creme);border-radius:999px;padding:5px 13px;font-size:.9rem;font-weight:500}
 
@@ -138,11 +131,25 @@ h2 em{color:var(--acento)}
 .obra-fim{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;margin-top:52px;background:var(--acento);color:#fff;border-radius:24px;padding:28px 34px}
 .obra-fim p{font-family:var(--serif);font-size:1.6rem;line-height:1.2}
 
-/* momentos */
-.mosaico{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.foto-item{position:relative;border-radius:var(--raio);overflow:hidden;cursor:zoom-in;aspect-ratio:4/3}
-.foto-item img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease-out}
-.foto-item .leg{position:absolute;inset:auto 0 0;padding:44px 16px 14px;background:linear-gradient(0deg,rgba(36,22,27,.78),transparent);color:#fff;font-weight:600;font-size:.95rem;text-align:left}
+/* o que a gente já fez: fotos inteiras, em fileiras */
+.marco .obra-foto{position:relative;border-radius:22px;overflow:hidden}
+.marco img{aspect-ratio:21/9;border-radius:22px}
+.marco .obra-foto span{position:absolute;inset:auto 0 0;padding:60px 28px 22px;background:linear-gradient(0deg,rgba(36,22,27,.82),transparent);color:#fff;font-family:var(--serif);font-weight:400;font-size:clamp(1.3rem,3vw,2.2rem)}
+.mural{display:flex;flex-wrap:wrap;align-items:flex-start;gap:12px;margin-top:12px}
+.mural[data-etapa="palestras"]{--h:220px}
+.mural .obra-foto{flex:var(--r) 1 calc(var(--r) * var(--h,260px));min-width:0}
+.mural img{aspect-ratio:var(--r);height:auto;max-height:520px}
+.etapa > .chips{margin-top:18px}
+.creme .chips li{background:#fff}
+.testemunho{display:grid;grid-template-columns:1fr 1.45fr;gap:36px;align-items:center;margin-top:58px;background:#fff;border:1px solid var(--borda);border-radius:28px;padding:36px}
+.testemunho small{color:var(--acento);font-weight:600;font-size:.95rem}
+.testemunho h3{font-weight:400;font-size:clamp(1.9rem,3.4vw,2.6rem);line-height:1.08;margin:8px 0 14px}
+.testemunho p{color:var(--suave);margin-bottom:10px}
+.testemunho p b{color:var(--vinho)}
+.testemunho .seta{margin-top:8px}
+.passo-a-passo{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.passo-a-passo img{aspect-ratio:1}
+.logo-rodape{width:170px;height:auto;border-radius:18px}
 
 /* palestras */
 .convite{display:grid;grid-template-columns:1fr 1fr;border-radius:28px;overflow:hidden;background:var(--creme)}
@@ -264,14 +271,14 @@ blockquote cite{display:block;font:600 .95rem var(--sans);color:var(--suave);mar
   .menu a{padding:15px 0;border-bottom:1px solid var(--borda);font-size:1.1rem}
   .topo.aberto .menu{opacity:1;visibility:visible;transform:none}
   .abre-menu{display:flex}
-  .mosaico,.pessoas,.cards{grid-template-columns:1fr 1fr}
-  .fazer{grid-template-columns:1fr 1fr}
+  .pessoas,.cards{grid-template-columns:1fr 1fr}
   .colunas{grid-template-columns:1fr 1fr}
   .gente{grid-template-columns:1fr;gap:26px}
 }
 @media(max-width:860px){
   .historia,.apoio,.obra-abre{grid-template-columns:1fr;gap:26px}
   .obra-grade.antes,.obra-grade.andando,.obra-grade.pronto{grid-template-columns:repeat(3,1fr)}
+  .testemunho{grid-template-columns:1fr;gap:22px}
   .linha{grid-template-columns:1fr;margin-top:36px;border-left:2px solid var(--rosa);margin-left:8px}
   .linha li{border:0;padding:0 0 26px 28px}
   .linha li:last-child{padding-bottom:0}
@@ -292,6 +299,14 @@ blockquote cite{display:block;font:600 .95rem var(--sans);color:var(--suave);mar
   .obra-grade::-webkit-scrollbar{display:none}
   .obra-grade .obra-foto{flex:0 0 66%;scroll-snap-align:start}
   .obra-fim{padding:24px 22px}
+  .marco img{aspect-ratio:4/3}
+  .marco .obra-foto span{padding:44px 16px 14px}
+  .mural{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x mandatory;margin:12px -22px 0;padding:0 22px 8px;scroll-padding-left:22px;scrollbar-width:none}
+  .mural::-webkit-scrollbar{display:none}
+  .mural .obra-foto{flex:0 0 auto;width:min(calc(var(--r) * 250px),82vw);scroll-snap-align:start}
+  .mural img{aspect-ratio:auto;height:250px}
+  .testemunho{padding:24px 18px;margin-top:40px}
+  .passo-a-passo{gap:10px}
   .topo .wrap{height:66px}.menu{top:66px}html{scroll-padding-top:66px}
   .topo .btn-zap-topo{display:none}
   .marca img{width:40px}.marca b{font-size:1.12rem}
@@ -299,12 +314,9 @@ blockquote cite{display:block;font:600 .95rem var(--sans);color:var(--suave);mar
   .abertura .btn{flex:1;padding:15px 10px;font-size:.98rem}
   .cabeca{margin-bottom:20px}
   /* no celular os cards e os momentos passam de lado */
-  .fazer{grid-template-columns:1fr;gap:18px}
-  .fazer img{aspect-ratio:16/10}
-  .cards,.mosaico{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -22px;padding:0 22px 6px;scroll-padding-left:22px;scrollbar-width:none}
-  .cards::-webkit-scrollbar,.mosaico::-webkit-scrollbar{display:none}
-  .cards .card,.mosaico .foto-item,.pessoas .pessoa{flex:0 0 82%;scroll-snap-align:start}
-  .mosaico .foto-item{flex-basis:84%}
+  .cards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -22px;padding:0 22px 6px;scroll-padding-left:22px;scrollbar-width:none}
+  .cards::-webkit-scrollbar{display:none}
+  .cards .card,.pessoas .pessoa{flex:0 0 82%;scroll-snap-align:start}
   .convite{grid-template-columns:1fr}
   .convite img{height:220px}
   .convite .lado{padding:26px 24px 30px;gap:12px}
@@ -333,11 +345,12 @@ blockquote cite{display:block;font:600 .95rem var(--sans);color:var(--suave);mar
 /* movimento */
 @keyframes entrar{from{opacity:0;translate:0 26px}to{opacity:1;translate:0 0}}
 @keyframes aproximar{from{scale:1.08}to{scale:1}}
+@keyframes alternar{0%,46%{opacity:0}50%,96%{opacity:1}100%{opacity:0}}
 @media(prefers-reduced-motion:no-preference){
   .texto > *,.surge.visto{animation:entrar .7s ease-out backwards}
-  .texto p,.card:nth-child(2),.foto-item:nth-child(2){animation-delay:.12s}
-  .texto .acoes,.card:nth-child(3),.foto-item:nth-child(3){animation-delay:.22s}
-  .foto-item:nth-child(4){animation-delay:.32s}
+  .texto p,.card:nth-child(2){animation-delay:.12s}
+  .texto .acoes,.card:nth-child(3){animation-delay:.22s}
   .foto-abertura img{animation:aproximar 2.4s ease-out}
+  .foto-abertura .segunda{animation:alternar 12s ease-in-out infinite}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}

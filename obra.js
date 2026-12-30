@@ -109,23 +109,25 @@ window.OBRA = {
 };
 
 (function () {
-  var todas = [];
+  var fontes = Object.assign({}, window.OBRA, window.FEITOS), albuns = {};
   document.querySelectorAll("[data-etapa]").forEach(function (el) {
-    el.innerHTML = window.OBRA[el.dataset.etapa].map(function (f) {
-      var i = todas.push(f) - 1;
-      return '<button class="obra-foto surge" data-i="' + i + '" aria-label="Ampliar: ' + f.legenda + '">' +
+    var sec = el.closest("section").id, lista = albuns[sec] = albuns[sec] || [];
+    el.innerHTML = fontes[el.dataset.etapa].map(function (f) {
+      var i = lista.push(f) - 1, r = f.r ? ' style="--r:' + f.r + '"' : '';
+      return '<button class="obra-foto surge" data-i="' + i + '"' + r + ' aria-label="Ampliar: ' + f.legenda + '">' +
         '<img src="' + f.foto + '" alt="' + f.legenda + '" style="object-position:' + f.pos + '" loading="lazy"><span>' + f.legenda + '</span></button>';
     }).join("");
   });
-  var dlg = document.getElementById("ampliada-obra"), atual = 0;
+  var dlg = document.getElementById("ampliada-obra"), atual = 0, todas = [];
   function mostrar(i) {
     atual = (i + todas.length) % todas.length;
     var f = todas[atual], img = dlg.querySelector("img");
     img.src = f.foto; img.alt = f.legenda;
     dlg.querySelector("p").textContent = f.legenda + " · " + (atual + 1) + " de " + todas.length;
   }
-  document.getElementById("obra").addEventListener("click", function (e) {
+  document.addEventListener("click", function (e) {
     var b = e.target.closest("button.obra-foto"); if (!b) return;
+    todas = albuns[b.closest("section").id];
     mostrar(+b.dataset.i); dlg.showModal();
   });
   dlg.querySelector(".fechar").onclick = function () { dlg.close(); };
