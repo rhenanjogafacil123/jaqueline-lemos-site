@@ -288,7 +288,15 @@ window.observarSurgir = function () {
   var els = document.querySelectorAll(".surge:not(.visto)");
   if (!("IntersectionObserver" in window)) { els.forEach(function (e) { e.classList.add("visto"); }); return; }
   var io = new IntersectionObserver(function (ents) {
-    ents.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add("visto"); io.unobserve(en.target); } });
+    ents.forEach(function (en) {
+      if (!en.isIntersecting) return;
+      // numa fileira que corre de lado, a fileira inteira aparece junto
+      var pai = en.target.parentNode;
+      var grupo = pai.scrollWidth > pai.clientWidth + 4 ? pai.querySelectorAll(":scope > .surge") : [en.target];
+      Array.prototype.forEach.call(grupo, function (e) { e.classList.add("visto"); io.unobserve(e); });
+    });
   }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
   els.forEach(function (e) { io.observe(e); });
+  // so esconde o que ainda vai animar depois que o observador esta ligado
+  document.documentElement.classList.add("anima");
 };
