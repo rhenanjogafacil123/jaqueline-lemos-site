@@ -52,7 +52,7 @@
           </div>
           <div class="bloco">
             <h2>Quem realiza</h2>
-            <p class="lead">O Mulheres em Ação, um projeto feito por uma equipe de mulheres. No WhatsApp a gente conta quem vai receber você.</p>
+            <p class="lead" id="quem">O Mulheres em Ação, um projeto feito por uma equipe de mulheres. No WhatsApp a gente conta quem vai receber você.</p>
           </div>
         </div>
       </div>
@@ -102,6 +102,8 @@
   document.getElementById("nota-temas").textContent = c.caminho === "cursos"
     ? "O programa completo é enviado pelo WhatsApp."
     : "Datas, local e detalhes são enviados pelo WhatsApp.";
+
+  if (c.id === "maes-atipicas") document.getElementById("quem").innerHTML = 'Jaqueline Lemos, psicanalista e também mãe atípica. <a class="seta" href="index.html#maes">Conheça a história dela</a>';
 
   if (!c.temas.length) document.getElementById("temas").hidden = true;
   var link = acao.link;
